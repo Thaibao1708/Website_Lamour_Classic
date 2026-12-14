@@ -2554,3 +2554,318 @@ body {
 .auth__card--register .auth__switch {
   margin-top: 24px;
 }
+
+/* ===== Trang Về chúng tôi (About Us) ===== */
+.container-wide {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.about-page {
+  padding-bottom: 60px;
+}
+
+.about-page__title {
+  font-family: var(--font-heading);
+  font-size: 49px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+/* 1. Giới thiệu */
+.intro {
+  display: flex;
+  gap: 26px;
+  max-width: 1308px;
+  padding-top: 34px;
+}
+
+.intro__card {
+  flex: 0 1 748px;
+  min-height: 608px;
+  padding: 61px 50px 40px 58px;
+  border-radius: 20px;
+  background-color: var(--color-card);
+  box-shadow: 0 4px 14px rgba(104, 65, 42, 0.12);
+}
+
+.intro__title {
+  font-family: var(--font-heading);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.intro__body {
+  margin-top: 20px;
+  padding-left: 37px;
+  border-left: 2px solid var(--color-brown);
+}
+
+.intro__body p {
+  font-size: 16px;
+  line-height: 1.55;
+  text-align: justify;
+}
+
+.intro__body p + p {
+  margin-top: 14px;
+}
+
+.intro__image {
+  flex: 0 1 486px;
+  min-width: 0;
+  height: 608px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* 2. Tầm nhìn & Sứ mệnh */
+.vision {
+  max-width: 1394px;
+  padding-top: 90px;
+}
+
+.vision__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 29px;
+}
+
+.vision__card {
+  position: relative;
+  height: 586px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.vision__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vision__caption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  min-height: 174px;
+  padding: 22px 34px;
+  background-color: rgba(247, 237, 227, 0.9);
+}
+
+.vision__caption p {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+/* 3. Giá trị cốt lõi */
+.values {
+  max-width: 1408px;
+  padding-top: 90px;
+}
+
+.values__list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin-top: 41px;
+}
+
+.value {
+  min-height: 318px;
+  padding: 32px 30px;
+  border: 1px solid var(--color-brown);
+  border-radius: 20px;
+  background-color: var(--color-card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.value:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(104, 65, 42, 0.15);
+}
+
+.value__name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.value__text {
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* 4. Quá trình phát triển */
+.timeline {
+  max-width: 1351px;
+  padding-top: 90px;
+}
+
+.timeline__layout {
+  display: flex;
+  gap: 50px;
+  margin-top: 43px;
+}
+
+.timeline__image {
+  flex: 0 0 585px;
+  width: 585px;
+  height: 519px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.timeline__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.timeline__panel {
+  display: none;
+}
+
+.timeline__content:has(#y2021:checked) .timeline__panel--2021,
+.timeline__content:has(#y2023:checked) .timeline__panel--2023,
+.timeline__content:has(#y2026:checked) .timeline__panel--2026 {
+  display: block;
+}
+
+.timeline__year {
+  font-family: var(--font-heading);
+  font-size: 160px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  color: var(--color-brown);
+  opacity: 0.9;
+}
+
+.timeline__text {
+  margin-top: 30px;
+  padding: 10px 0 10px 24px;
+  border-left: 3px solid var(--color-brown);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  line-height: 1.45;
+}
+
+.timeline__years {
+  display: flex;
+  align-items: center;
+  margin-top: auto;
+}
+
+.timeline__tab {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 183px;
+  height: 69px;
+  border: 1px solid var(--color-brown);
+  border-radius: 14px;
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.timeline__tab + .timeline__tab {
+  margin-left: 39px;
+}
+
+.timeline__tab + .timeline__tab::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  width: 40px;
+  height: 1px;
+  background-color: var(--color-brown);
+}
+
+.timeline__tab:hover {
+  background-color: var(--color-sand);
+}
+
+.timeline__content:has(#y2021:checked) [for="y2021"],
+.timeline__content:has(#y2023:checked) [for="y2023"],
+.timeline__content:has(#y2026:checked) [for="y2026"] {
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+}
+
+.timeline__content:has(input:focus-visible) .timeline__years {
+  outline: 2px dashed var(--color-brown);
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .intro,
+  .timeline__layout {
+    flex-direction: column;
+  }
+
+  .intro__card {
+    min-height: 0;
+    padding: 32px 24px;
+  }
+
+  .intro__image,
+  .timeline__image {
+    flex: none;
+    width: 100%;
+    height: 320px;
+  }
+
+  .about-page__title {
+    font-size: 36px;
+  }
+
+  .vision__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vision__card {
+    height: 420px;
+  }
+
+  .values__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline__year {
+    font-size: 96px;
+  }
+
+  .timeline__years {
+    margin-top: 24px;
+  }
+
+  .timeline__tab {
+    width: 96px;
+    height: 52px;
+    font-size: 22px;
+  }
+
+  .timeline__tab + .timeline__tab {
+    margin-left: 24px;
+  }
+
+  .timeline__tab + .timeline__tab::before {
+    width: 25px;
+  }
+}

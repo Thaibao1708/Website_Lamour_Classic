@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Về chúng tôi | Lamour Classic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="assets/images/logo.png" alt="L'amour Classic" width="105" height="58">
+      </a>
+
+      <nav class="nav" aria-label="Menu chính">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link nav__link--dropdown is-active" aria-current="page">About Us</a></li>
+          <li><a href="products.html" class="nav__link nav__link--dropdown">Products</a></li>
+          <li><a href="order.html" class="nav__link">Order</a></li>
+          <li><a href="blog.html" class="nav__link nav__link--dropdown">Blog</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#" class="header__icon" aria-label="Tìm kiếm">
+          <img src="assets/icons/search.svg" alt="" width="17" height="17">
+        </a>
+        <span class="header__divider" aria-hidden="true"></span>
+        <a href="login.html" class="header__icon" aria-label="Tài khoản">
+          <img src="assets/icons/user.svg" alt="" width="14" height="15">
+        </a>
+        <a href="cart.html" class="header__icon header__cart" aria-label="Giỏ hàng">
+          <img src="assets/icons/cart.svg" alt="" width="18" height="16">
+          <span class="header__badge">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="about-page">
+    <!-- 1. Giới thiệu -->
+    <section id="gioi-thieu" class="intro container-wide">
+      <div class="intro__card">
+        <h1 class="intro__title">Chào mừng bạn đến với L’amour Classic!</h1>
+        <div class="intro__body">
+          <p>Là một ngôi nhà nhỏ mang bánh ngọt Pháp cổ điển mang đậm hơi thở thủ công, tinh tế và ấm áp, được đặt trong bối cảnh đời sống hiện đại tại Việt Nam. Không chỉ là nơi bán bánh, tiệm được định hình như một khoảng dừng chân dịu dàng — nơi hương bơ, bột mì, ánh sáng ấm và những nét vẽ cổ điển cùng nhau kể một câu chuyện chậm rãi về sự trân trọng nguyên bản và cảm xúc sum vầy.</p>
+          <p>Ở đây là hình ảnh một tiệm bánh ngọt Pháp thủ công mang sắc thái dịu dàng, giản dị và giàu cảm xúc — nơi hương thơm của bánh mới ra lò, không gian ấm áp và sự tận tâm gặp nhau để làm ngọt thêm những khoảnh khắc đời thường.</p>
+          <p>Chúc bạn có những phút thảnh thơi trong “ngôi nhà hương vị” này và tận hưởng hành trình khám phá thú vị của riêng mình, bạn nhé!</p>
+        </div>
+      </div>
+      <img src="assets/images/store.png" alt="Không gian tiệm bánh L’amour Classic" width="486" height="608" class="intro__image">
+    </section>
+
+    <!-- 2. Tầm nhìn & Sứ mệnh -->
+    <section id="tam-nhin" class="vision container-wide" aria-labelledby="vision-title">
+      <h2 id="vision-title" class="about-page__title">Tầm nhìn &amp; Sứ mệnh</h2>
+      <div class="vision__grid">
+        <article class="vision__card">
+          <img src="assets/images/hero.png" alt="" width="661" height="586" class="vision__image">
+          <div class="vision__caption">
+            <h3 class="visually-hidden">Tầm nhìn</h3>
+            <p>Trở thành tiệm bánh ngọt Pháp thủ công cổ điển gần gũi và được yêu mến tại Việt Nam nơi hương vị tinh tế hòa quyện cùng sự bình yên, ấm áp trong từng khoảnh khắc thường nhật.</p>
+          </div>
+        </article>
+        <article class="vision__card">
+          <img src="assets/images/shop-banh-kem-dau.png" alt="" width="661" height="586" class="vision__image">
+          <div class="vision__caption">
+            <h3 class="visually-hidden">Sứ mệnh</h3>
+            <p>Chăm chút từng mẻ bánh tươi mới mỗi ngày từ nguyên liệu chọn lọc và kỹ thuật truyền thống. Mang đến hương vị ngọt thanh, cân bằng để làm đẹp thêm những buổi gặp gỡ, sẻ chia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Giá trị cốt lõi -->
+    <section id="gia-tri" class="values container-wide" aria-labelledby="values-title">
+      <h2 id="values-title" class="about-page__title">Giá trị cốt lõi</h2>
+      <ul class="values__list">
+        <li class="value">
+          <h3 class="value__name"><img src="assets/icons/wheat.svg" alt="" width="32" height="32">Nguyên bản</h3>
+          <p class="value__text">Sử dụng nguyên liệu chọn lọc như bơ Pháp, bột mì thượng hạng, trái cây tươi theo mùa và nói không với chất bảo quản hay hương liệu nhân tạo.</p>
+        </li>
+        <li class="value">
+          <h3 class="value__name"><img src="assets/icons/utensils.svg" alt="" width="32" height="32">Thủ công</h3>
+          <p class="value__text">Thực hiện trọn vẹn từng công đoạn cán bột, ủ men và trang trí bằng đôi tay khéo léo cùng sự kiên nhẫn của người thợ làm bánh.</p>
+        </li>
+        <li class="value">
+          <h3 class="value__name"><img src="assets/icons/sparkles.svg" alt="" width="32" height="32">Tươi mới</h3>
+          <p class="value__text">Nướng bánh theo từng mẻ nhỏ trong ngày để luôn giữ được độ giòn thơm, mềm ẩm và hương vị hoàn hảo nhất.</p>
+        </li>
+        <li class="value">
+          <h3 class="value__name"><img src="assets/icons/heart-handshake.svg" alt="" width="32" height="32">Tận tâm</h3>
+          <p class="value__text">Phục vụ bằng sự chân thành, giản dị và chu đáo từ nụ cười đón tiếp đến từng chiếc hộp bánh trao tay.</p>
+        </li>
+        <li class="value">
+          <h3 class="value__name"><img src="assets/icons/balance.svg" alt="" width="32" height="32">Tinh tế</h3>
+          <p class="value__text">Tiết chế độ ngọt hài hòa với khẩu vị người Việt nhưng vẫn giữ trọn nét cổ điển, thanh lịch của bánh ngọt Pháp.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Quá trình phát triển: bấm năm để đổi nội dung (radio + :has, không cần JavaScript) -->
+    <section id="phat-trien" class="timeline container-wide" aria-labelledby="timeline-title">
+      <h2 id="timeline-title" class="about-page__title">Quá trình phát triển</h2>
+      <div class="timeline__layout">
+        <img src="assets/images/store.png" alt="" width="585" height="519" class="timeline__image">
+        <div class="timeline__content">
+          <input type="radio" name="year" id="y2021" class="visually-hidden" checked>
+          <input type="radio" name="year" id="y2023" class="visually-hidden">
+          <input type="radio" name="year" id="y2026" class="visually-hidden">
+
+          <div class="timeline__panel timeline__panel--2021">
+            <p class="timeline__year">2021</p>
+            <p class="timeline__text">Bắt đầu từ những mẻ bánh Pháp thử nghiệm trong căn bếp nhỏ, nuôi dưỡng tình yêu với bơ, bột mì và kỹ thuật nướng bánh thủ công truyền thống.</p>
+          </div>
+          <div class="timeline__panel timeline__panel--2023">
+            <p class="timeline__year">2023</p>
+            <p class="timeline__text">Mở cửa tiệm bánh đầu tiên, mang những chiếc bánh ngọt Pháp cổ điển đến gần hơn với khách hàng yêu thích hương vị thủ công.</p>
+          </div>
+          <div class="timeline__panel timeline__panel--2026">
+            <p class="timeline__year">2026</p>
+            <p class="timeline__text">Ra mắt website đặt bánh trực tuyến, giao hàng tận nơi để hương vị L’amour Classic theo bạn đến mọi khoảnh khắc.</p>
+          </div>
+
+          <div class="timeline__years" role="group" aria-label="Chọn năm">
+            <label for="y2021" class="timeline__tab">2021</label>
+            <label for="y2023" class="timeline__tab">2023</label>
+            <label for="y2026" class="timeline__tab">2026</label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__main">
+      <a href="index.html" class="footer__logo">
+        <img src="assets/images/logo-footer.png" alt="L'amour Classic" width="142" height="121">
+      </a>
+
+      <span class="footer__divider" aria-hidden="true"></span>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Quick contact</h2>
+        <ul class="footer__list">
+          <li><a href="about.html">About us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Support</h2>
+        <ul class="footer__list">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--contact">
+        <h2 class="footer__title">Contact VN</h2>
+        <ul class="footer__list footer__list--icon">
+          <li>
+            <img src="assets/icons/phone.svg" alt="" width="18" height="18" class="footer__phone-icon">
+            <a href="tel:+84xxxxxxxxxxxx">+84xxxxxxxxxxxx</a>
+          </li>
+          <li>
+            <img src="assets/icons/mail.svg" alt="" width="17" height="17">
+            <a href="mailto:Lamour@gmail.com">Lamour@gmail.com</a>
+          </li>
+          <li>
+            <img src="assets/icons/location.svg" alt="" width="16" height="16">
+            <span>Phường phú tân, HCMC</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--social">
+        <h2 class="footer__title">Follow Us</h2>
+        <ul class="footer__social">
+          <li><a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="" width="20" height="20"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="" width="23" height="23"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="" width="21" height="15"></a></li>
+          <li><a href="#" aria-label="TikTok"><img src="assets/icons/tiktok.svg" alt="" width="21" height="21"></a></li>
+        </ul>
+      </div>
+
+      <span class="footer__divider" aria-hidden="true"></span>
+
+      <div class="footer__col footer__col--newsletter">
+        <h2 class="footer__title">Join Our Membership</h2>
+        <p class="footer__text">Get the notice and discount</p>
+        <form class="newsletter" action="#" method="post">
+          <label for="newsletter-email" class="visually-hidden">Email của bạn</label>
+          <input type="email" id="newsletter-email" name="email" class="newsletter__input" placeholder="Your email address" required>
+          <button type="submit" class="newsletter__button" aria-label="Đăng ký">
+            <img src="assets/icons/arrow.svg" alt="" width="20" height="20">
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 L’amour Classic</p>
+      <p class="footer__love">Release with love <img src="assets/icons/heart.svg" alt="" width="12" height="12"></p>
+    </div>
+  </footer>
+
+</body>
+</html>
