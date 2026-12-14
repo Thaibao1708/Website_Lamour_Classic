@@ -90,7 +90,7 @@
 
         <p class="detail__desc">Bánh kem tròn với cốt bông lan vani mềm nhẹ, kem tươi ít ngọt và dâu tây tươi xếp đầy mặt bánh. Lựa chọn xinh xắn cho sinh nhật và những buổi sum vầy.</p>
 
-        <form class="buy" action="order.html">
+        <form class="buy" action="order.html" data-id="banh-kem-dau" data-name="Bánh kem dâu" data-price="85000" data-image="assets/images/shop-banh-kem-dau.png" data-url="product-banh-kem-dau.html">
           <div class="quantity">
             <button type="button" class="quantity__btn" aria-label="Giảm số lượng" onclick="this.nextElementSibling.stepDown()">−</button>
             <input type="number" name="quantity" value="1" min="1" max="99" class="quantity__input" aria-label="Số lượng">
@@ -196,5 +196,6 @@
     </div>
   </footer>
 
+  <script src="js/cart.js"></script>
 </body>
 </html>

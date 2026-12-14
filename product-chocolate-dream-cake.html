@@ -90,7 +90,7 @@
 
         <p class="detail__desc">Chiếc bánh socola nhiều tầng dành cho những tín đồ cacao: cốt bánh ẩm mềm, kem socola mượt và lớp phủ ganache bóng. Đậm đà nhưng vẫn cân bằng, không gắt ngọt.</p>
 
-        <form class="buy" action="order.html">
+        <form class="buy" action="order.html" data-id="chocolate-dream-cake" data-name="Chocolate Dream Cake" data-price="90000" data-image="assets/images/product-chocolate-dream-cake.png" data-url="product-chocolate-dream-cake.html">
           <div class="quantity">
             <button type="button" class="quantity__btn" aria-label="Giảm số lượng" onclick="this.nextElementSibling.stepDown()">−</button>
             <input type="number" name="quantity" value="1" min="1" max="99" class="quantity__input" aria-label="Số lượng">
@@ -196,5 +196,6 @@
     </div>
   </footer>
 
+  <script src="js/cart.js"></script>
 </body>
 </html>

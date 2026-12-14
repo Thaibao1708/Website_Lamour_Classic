@@ -90,7 +90,7 @@
 
         <p class="detail__desc">Croissant bơ nhân kem hạnh nhân, phủ hạnh nhân lát nướng vàng và chút đường bột. Lớp vỏ giòn rụm, nhân béo thơm, thêm chút sang trọng cho bữa sáng.</p>
 
-        <form class="buy" action="order.html">
+        <form class="buy" action="order.html" data-id="croissant-hanh-nhan" data-name="Croissant Hạnh Nhân" data-price="55000" data-image="assets/images/shop-croissant-hanh-nhan.png" data-url="product-croissant-hanh-nhan.html">
           <div class="quantity">
             <button type="button" class="quantity__btn" aria-label="Giảm số lượng" onclick="this.nextElementSibling.stepDown()">−</button>
             <input type="number" name="quantity" value="1" min="1" max="99" class="quantity__input" aria-label="Số lượng">
@@ -196,5 +196,6 @@
     </div>
   </footer>
 
+  <script src="js/cart.js"></script>
 </body>
 </html>

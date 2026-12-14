@@ -110,28 +110,12 @@
       <section class="checkout__card summary">
         <h2 class="checkout__card-title">Tóm tắt đơn hàng</h2>
 
-        <ul class="summary__items">
-          <li class="summary__item">
-            <img src="assets/images/shop-croissant-bo-phap.png" alt="" width="98" height="86">
-            <div>
-              <p class="summary__name">Croissant Bơ Pháp</p>
-              <p>55.000đ</p>
-            </div>
-            <p class="summary__line-total">55.000đ</p>
-          </li>
-          <li class="summary__item">
-            <img src="assets/images/shop-strawberry-shortcake.png" alt="" width="98" height="86">
-            <div>
-              <p class="summary__name">Strawberry Shortcake</p>
-              <p>45.000đ</p>
-            </div>
-            <p class="summary__line-total">45.000đ</p>
-          </li>
-        </ul>
+        <ul class="summary__items"></ul>
+        <p class="summary__empty" hidden>Giỏ hàng đang trống. <a href="products.html">Chọn bánh ngay</a></p>
 
         <dl class="summary__rows">
-          <div><dt>Tạm tính</dt><dd>100.000đ</dd></div>
-          <div><dt>Phí vận chuyển</dt><dd>20.000đ</dd></div>
+          <div><dt>Tạm tính</dt><dd class="summary__subtotal">0đ</dd></div>
+          <div><dt>Phí vận chuyển</dt><dd class="summary__shipping">0đ</dd></div>
         </dl>
 
         <label for="co-coupon" class="visually-hidden">Mã giảm giá</label>
@@ -139,7 +123,7 @@
 
         <dl class="summary__total">
           <dt>Tổng cộng</dt>
-          <dd>120.000đ</dd>
+          <dd class="summary__grand">0đ</dd>
         </dl>
 
         <button type="submit" class="summary__submit">Đặt hàng ngay</button>
@@ -233,5 +217,6 @@
     </div>
   </footer>
 
+  <script src="js/cart.js"></script>
 </body>
 </html>

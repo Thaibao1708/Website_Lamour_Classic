@@ -90,7 +90,7 @@
 
         <p class="detail__desc">Những chiếc macaron hồng xinh với lớp vỏ giòn mỏng, ruột dẻo và nhân kem dâu tây chua ngọt. Món quà nhỏ ngọt ngào cho buổi trà chiều.</p>
 
-        <form class="buy" action="order.html">
+        <form class="buy" action="order.html" data-id="banh-macaron-dau" data-name="Bánh Macaron Dâu" data-price="85000" data-image="assets/images/shop-macaron-dau.png" data-url="product-banh-macaron-dau.html">
           <div class="quantity">
             <button type="button" class="quantity__btn" aria-label="Giảm số lượng" onclick="this.nextElementSibling.stepDown()">−</button>
             <input type="number" name="quantity" value="1" min="1" max="99" class="quantity__input" aria-label="Số lượng">
@@ -196,5 +196,6 @@
     </div>
   </footer>
 
+  <script src="js/cart.js"></script>
 </body>
 </html>

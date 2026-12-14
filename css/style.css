@@ -3835,3 +3835,23 @@ main [id] {
   font-family: var(--font-heading);
   font-size: 18px;
 }
+
+.summary__empty {
+  padding: 20px 0;
+  font-size: 17px;
+  text-align: center;
+}
+
+.summary__empty[hidden] {
+  display: none;
+}
+
+.summary__empty a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.summary__submit:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

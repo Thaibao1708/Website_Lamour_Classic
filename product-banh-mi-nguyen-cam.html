@@ -90,7 +90,7 @@
 
         <p class="detail__desc">Ổ bánh mì nguyên cám nướng mới mỗi sáng, vỏ giòn nhẹ, ruột mềm và thơm mùi lúa mạch. Ít ngọt, giàu chất xơ, hợp cho bữa sáng nhẹ nhàng hay kẹp cùng rau và trứng.</p>
 
-        <form class="buy" action="order.html">
+        <form class="buy" action="order.html" data-id="banh-mi-nguyen-cam" data-name="Bánh Mì Nguyên Cám" data-price="35000" data-image="assets/images/shop-banh-mi-nguyen-cam.png" data-url="product-banh-mi-nguyen-cam.html">
           <div class="quantity">
             <button type="button" class="quantity__btn" aria-label="Giảm số lượng" onclick="this.nextElementSibling.stepDown()">−</button>
             <input type="number" name="quantity" value="1" min="1" max="99" class="quantity__input" aria-label="Số lượng">
@@ -196,5 +196,6 @@
     </div>
   </footer>
 
+  <script src="js/cart.js"></script>
 </body>
 </html>

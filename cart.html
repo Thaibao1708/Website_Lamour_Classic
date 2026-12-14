@@ -71,45 +71,12 @@
   <main class="cart">
     <div class="page-heading">
       <h1 class="page-heading__title">Giỏ hàng</h1>
-      <p class="page-heading__subtitle">Bạn có <span class="cart__count">2</span> sản phẩm trong giỏ</p>
+      <p class="page-heading__subtitle">Bạn có <span class="cart__count">0</span> sản phẩm trong giỏ</p>
     </div>
 
     <div class="cart__layout">
       <section class="cart__list" aria-label="Sản phẩm trong giỏ">
-        <ul class="cart__items">
-          <li class="cart-item" data-price="55000">
-            <img src="assets/images/shop-croissant-bo-phap.png" alt="" width="120" height="105" class="cart-item__image">
-            <div class="cart-item__info">
-              <a href="product.html" class="cart-item__name">Croissant Bơ Pháp</a>
-              <p class="cart-item__price">55.000đ</p>
-            </div>
-            <div class="quantity quantity--small">
-              <button type="button" class="quantity__btn" aria-label="Giảm số lượng Croissant Bơ Pháp" data-step="-1">−</button>
-              <input type="number" value="1" min="1" max="99" class="quantity__input" aria-label="Số lượng Croissant Bơ Pháp">
-              <button type="button" class="quantity__btn" aria-label="Tăng số lượng Croissant Bơ Pháp" data-step="1">+</button>
-            </div>
-            <p class="cart-item__total">55.000đ</p>
-            <button type="button" class="cart-item__remove" aria-label="Xóa Croissant Bơ Pháp khỏi giỏ">
-              <img src="assets/icons/trash.svg" alt="" width="22" height="22">
-            </button>
-          </li>
-          <li class="cart-item" data-price="45000">
-            <img src="assets/images/shop-strawberry-shortcake.png" alt="" width="120" height="105" class="cart-item__image">
-            <div class="cart-item__info">
-              <a href="product-strawberry-shortcake.html" class="cart-item__name">Strawberry Shortcake</a>
-              <p class="cart-item__price">45.000đ</p>
-            </div>
-            <div class="quantity quantity--small">
-              <button type="button" class="quantity__btn" aria-label="Giảm số lượng Strawberry Shortcake" data-step="-1">−</button>
-              <input type="number" value="1" min="1" max="99" class="quantity__input" aria-label="Số lượng Strawberry Shortcake">
-              <button type="button" class="quantity__btn" aria-label="Tăng số lượng Strawberry Shortcake" data-step="1">+</button>
-            </div>
-            <p class="cart-item__total">45.000đ</p>
-            <button type="button" class="cart-item__remove" aria-label="Xóa Strawberry Shortcake khỏi giỏ">
-              <img src="assets/icons/trash.svg" alt="" width="22" height="22">
-            </button>
-          </li>
-        </ul>
+        <ul class="cart__items"></ul>
 
         <div class="cart__empty" hidden>
           <img src="assets/icons/cart.svg" alt="" width="72" height="66" class="cart__empty-icon">
@@ -123,12 +90,12 @@
       <section class="checkout__card summary cart__summary" aria-labelledby="cart-summary-title">
         <h2 id="cart-summary-title" class="checkout__card-title">Tóm tắt đơn hàng</h2>
         <dl class="summary__rows">
-          <div><dt>Tạm tính</dt><dd class="cart__subtotal">100.000đ</dd></div>
-          <div><dt>Phí vận chuyển</dt><dd class="cart__shipping">20.000đ</dd></div>
+          <div><dt>Tạm tính</dt><dd class="cart__subtotal">0đ</dd></div>
+          <div><dt>Phí vận chuyển</dt><dd class="cart__shipping">0đ</dd></div>
         </dl>
         <dl class="summary__total">
           <dt>Tổng cộng</dt>
-          <dd class="cart__grand">120.000đ</dd>
+          <dd class="cart__grand">0đ</dd>
         </dl>
         <a href="order.html" class="summary__submit cart__checkout">Tiến hành đặt hàng</a>
         <p class="cart__note">Mã giảm giá có thể nhập ở bước thanh toán.</p>
@@ -212,49 +179,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var PHI_SHIP = 20000;
-      var list = document.querySelector(".cart__items");
-      function vnd(n) { return n.toLocaleString("vi-VN") + "đ"; }
-
-      function capNhat() {
-        var items = list.querySelectorAll(".cart-item");
-        var tong = 0, soLuong = 0;
-        items.forEach(function (item) {
-          var input = item.querySelector(".quantity__input");
-          var sl = Math.min(99, Math.max(1, parseInt(input.value, 10) || 1));
-          input.value = sl;
-          var thanhTien = sl * Number(item.dataset.price);
-          item.querySelector(".cart-item__total").textContent = vnd(thanhTien);
-          tong += thanhTien;
-          soLuong += sl;
-        });
-        var trong = items.length === 0;
-        document.querySelector(".cart__count").textContent = soLuong;
-        document.querySelector(".cart__subtotal").textContent = vnd(tong);
-        document.querySelector(".cart__shipping").textContent = vnd(trong ? 0 : PHI_SHIP);
-        document.querySelector(".cart__grand").textContent = vnd(trong ? 0 : tong + PHI_SHIP);
-        document.querySelector(".header__badge").textContent = soLuong;
-        document.querySelector(".cart__empty").hidden = !trong;
-        document.querySelector(".cart__checkout").classList.toggle("is-disabled", trong);
-      }
-
-      list.addEventListener("click", function (e) {
-        var nut = e.target.closest("button");
-        if (!nut) return;
-        var item = nut.closest(".cart-item");
-        if (nut.dataset.step) {
-          var input = item.querySelector(".quantity__input");
-          input.value = (parseInt(input.value, 10) || 1) + Number(nut.dataset.step);
-        } else if (nut.classList.contains("cart-item__remove")) {
-          item.remove();
-        }
-        capNhat();
-      });
-      list.addEventListener("change", capNhat);
-      capNhat();
-    })();
-  </script>
+  <script src="js/cart.js"></script>
 </body>
 </html>
