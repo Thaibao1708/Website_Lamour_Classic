@@ -22,10 +22,33 @@
       <nav class="nav" aria-label="Menu chính">
         <ul class="nav__list">
           <li><a href="index.html" class="nav__link">Home</a></li>
-          <li><a href="about.html" class="nav__link nav__link--dropdown is-active" aria-current="page">About Us</a></li>
-          <li><a href="products.html" class="nav__link nav__link--dropdown">Products</a></li>
+          <li class="nav__item">
+            <a href="about.html" class="nav__link nav__link--dropdown is-active" aria-current="page">About Us</a>
+            <ul class="nav__menu">
+              <li><a href="about.html#gioi-thieu" class="nav__menu-link">Chào mừng</a></li>
+              <li><a href="about.html#tam-nhin" class="nav__menu-link">Tầm nhìn &amp; sứ mệnh</a></li>
+              <li><a href="about.html#gia-tri" class="nav__menu-link">Giá trị cốt lõi</a></li>
+              <li><a href="about.html#phat-trien" class="nav__menu-link">Quá trình phát triển</a></li>
+              <li><a href="about.html#loi-ich" class="nav__menu-link">Lợi ích cộng đồng</a></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a href="products.html" class="nav__link nav__link--dropdown">Products</a>
+            <ul class="nav__menu">
+              <li><a href="products.html#banh-mi" class="nav__menu-link">Bánh mì</a></li>
+              <li><a href="products.html#banh-kem" class="nav__menu-link">Bánh kem</a></li>
+              <li><a href="products.html#banh-ngot" class="nav__menu-link">Bánh ngọt</a></li>
+              <li><a href="products.html#theo-mua" class="nav__menu-link">Bánh theo mùa</a></li>
+            </ul>
+          </li>
           <li><a href="order.html" class="nav__link">Order</a></li>
-          <li><a href="blog.html" class="nav__link nav__link--dropdown">Blog</a></li>
+          <li class="nav__item">
+            <a href="blog.html" class="nav__link nav__link--dropdown">Blog</a>
+            <ul class="nav__menu">
+              <li><a href="blog.html#tin-tuc" class="nav__menu-link">Tin tức</a></li>
+              <li><a href="blog.html#khuyen-mai" class="nav__menu-link">Khuyến mãi</a></li>
+            </ul>
+          </li>
           <li><a href="contact.html" class="nav__link">Contact</a></li>
         </ul>
       </nav>
@@ -137,6 +160,23 @@
             <label for="y2026" class="timeline__tab">2026</label>
           </div>
         </div>
+      </div>
+    </section>
+    <!-- 5. Lợi ích cộng đồng -->
+    <section id="loi-ich" class="community container-wide" aria-labelledby="community-title">
+      <h2 id="community-title" class="about-page__title">Lợi ích cộng đồng</h2>
+      <p class="community__lead">Trao tặng những mẻ bánh mới cuối ngày đến các mái ấm và người lao động khó khăn quanh khu vực tiệm.</p>
+      <div class="community__grid">
+        <article class="community__item">
+          <img src="assets/images/shop-strawberry-shortcake.png" alt="" width="661" height="348" class="community__image">
+          <h3 class="community__name">Gắn kết</h3>
+          <p class="community__text">Tổ chức workshop làm bánh thủ công cuối tuần, lan tỏa niềm vui tự tay nhào nặn hương vị ngọt ngào.</p>
+        </article>
+        <article class="community__item">
+          <img src="assets/images/shop-banh-mi-nguyen-cam.png" alt="" width="661" height="348" class="community__image">
+          <h3 class="community__name">Bền vững</h3>
+          <p class="community__text">Sử dụng bao bì giấy thân thiện môi trường và đồng hành cùng nguồn nông sản sạch địa phương.</p>
+        </article>
       </div>
     </section>
   </main>

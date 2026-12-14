@@ -3324,3 +3324,114 @@ body {
     margin-top: 32px;
   }
 }
+
+/* ===== Menu thả xuống (About Us, Products, Blog) ===== */
+.nav__item {
+  position: relative;
+}
+
+.nav__menu {
+  position: absolute;
+  top: calc(100% + 14px);
+  left: 0;
+  z-index: 20;
+  min-width: 104px;
+  padding: 6px 0;
+  border-radius: 8px;
+  background-color: var(--color-cream);
+  box-shadow: 0 4px 14px rgba(104, 65, 42, 0.18);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+}
+
+/* Cầu nối vô hình để chuột đi từ chữ xuống menu không bị tắt */
+.nav__menu::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  left: 0;
+  height: 16px;
+}
+
+.nav__item:hover .nav__menu,
+.nav__item:focus-within .nav__menu {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.nav__menu-link {
+  display: block;
+  padding: 5px 14px 5px 10px;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+}
+
+.nav__menu-link:hover,
+.nav__menu-link:focus-visible {
+  background-color: var(--color-sand);
+}
+
+/* Nhảy tới từng phần không bị thanh đầu trang che mất */
+main [id] {
+  scroll-margin-top: 80px;
+}
+
+/* ===== About: Lợi ích cộng đồng ===== */
+.community {
+  max-width: 1390px;
+  padding-top: 90px;
+  text-align: center;
+}
+
+.community__lead {
+  max-width: 746px;
+  margin: 14px auto 0;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+.community__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 34px;
+}
+
+.community__image {
+  width: 100%;
+  height: 348px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.community__name {
+  margin-top: 14px;
+  font-family: var(--font-heading);
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.community__text {
+  max-width: 520px;
+  margin: 8px auto 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .community__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community__image {
+    height: 240px;
+  }
+}
