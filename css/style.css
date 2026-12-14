@@ -1,0 +1,67 @@
+/* ===== Biến dùng chung (sẽ chỉnh theo Figma) ===== */
+:root {
+  --color-text: #222222;
+  --color-bg: #ffffff;
+  --color-primary: #222222;
+  --color-border: #e5e5e5;
+
+  --font-main: Arial, Helvetica, sans-serif;
+
+  --container-width: 1200px;
+}
+
+/* ===== Chung ===== */
+body {
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ===== Header ===== */
+.header {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+.nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+/* ===== Hero ===== */
+.hero {
+  padding: 80px 0;
+  text-align: center;
+}
+
+/* ===== Footer ===== */
+.footer {
+  padding: 24px 0;
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
