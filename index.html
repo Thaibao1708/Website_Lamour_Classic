@@ -6,7 +6,7 @@
   <title>Lamour Classic</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -47,12 +47,144 @@
   </header>
 
   <main>
+    <!-- ===== Banner chào mừng ===== -->
     <section class="hero">
       <div class="container">
-        <h1>Lamour Classic</h1>
-        <p>Nội dung trang chủ sẽ được dựng ở bước sau.</p>
+        <div class="hero__content">
+          <p class="hero__welcome">Welcome to</p>
+          <h1 class="hero__title">L’amour</h1>
+          <p class="hero__tagline">Vị ngon cổ điển</p>
+          <a href="products.html" class="btn">Khám phá ngay</a>
+          <div class="hero__dots" aria-hidden="true">
+            <span class="is-active"></span><span></span><span></span>
+          </div>
+        </div>
       </div>
     </section>
+
+    <div class="container home">
+      <!-- ===== Danh mục + giao hàng ===== -->
+      <section class="home__top">
+        <h2 class="visually-hidden">Danh mục bánh</h2>
+        <ul class="categories">
+          <li>
+            <a href="products.html" class="category">
+              <span class="category__icon"><img src="assets/icons/croissant.svg" alt="" width="40" height="40"></span>
+              Bánh mì
+            </a>
+          </li>
+          <li>
+            <a href="products.html" class="category">
+              <span class="category__icon"><img src="assets/icons/ice-cream.svg" alt="" width="36" height="36"></span>
+              Bánh ngọt
+            </a>
+          </li>
+          <li>
+            <a href="products.html" class="category">
+              <span class="category__icon"><img src="assets/icons/cake.svg" alt="" width="28" height="28"></span>
+              Bánh kem
+            </a>
+          </li>
+          <li>
+            <a href="products.html" class="category">
+              <span class="category__icon"><img src="assets/icons/cupcake.svg" alt="" width="29" height="29"></span>
+              Bánh theo mùa
+            </a>
+          </li>
+        </ul>
+
+        <div class="delivery">
+          <img src="assets/icons/truck.svg" alt="" width="50" height="50">
+          <div>
+            <p class="delivery__title">Giao hàng tận nơi</p>
+            <p class="delivery__text">Nhanh chóng &amp; tiện lợi</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Giới thiệu ngắn ===== -->
+      <section class="about">
+        <img src="assets/images/store.png" alt="Mặt tiền tiệm bánh L'amour" class="about__image" width="436" height="160">
+        <div class="about__content">
+          <p class="about__script">About me</p>
+          <h2 class="about__title">L’amour Bakery</h2>
+          <p class="about__text">Mang đến những chiếc bánh ngọt được làm bằng cả tâm huyết, với hương vị tinh tế và chất lượng vượt trội</p>
+          <a href="about.html" class="btn btn--small">Khám phá ngay</a>
+        </div>
+        <img src="assets/images/croissant-sketch.png" alt="" class="about__sketch" width="240" height="169">
+      </section>
+
+      <div class="home__divider" aria-hidden="true"><span></span><span></span></div>
+
+      <!-- ===== Sản phẩm nổi bật ===== -->
+      <section>
+        <h2 class="visually-hidden">Sản phẩm nổi bật</h2>
+        <ul class="products">
+          <li class="product">
+            <img src="assets/images/product-croissant-bo-phap.png" alt="" class="product__image" width="232" height="119">
+            <div class="product__info">
+              <div>
+                <h3 class="product__name">Croissant Bơ pháp</h3>
+                <p class="product__price">45.000đ</p>
+              </div>
+              <button type="button" class="product__cart" aria-label="Thêm Croissant Bơ pháp vào giỏ">
+                <img src="assets/icons/cart-small.svg" alt="" width="10" height="9">
+              </button>
+            </div>
+          </li>
+          <li class="product">
+            <img src="assets/images/product-strawberry-shortcake.png" alt="" class="product__image" width="232" height="119">
+            <div class="product__info">
+              <div>
+                <h3 class="product__name">Strawberry Shortcake</h3>
+                <p class="product__price">45.000đ</p>
+              </div>
+              <button type="button" class="product__cart" aria-label="Thêm Strawberry Shortcake vào giỏ">
+                <img src="assets/icons/cart-small.svg" alt="" width="10" height="9">
+              </button>
+            </div>
+          </li>
+          <li class="product">
+            <img src="assets/images/product-chocolate-dream-cake.png" alt="" class="product__image" width="232" height="119">
+            <div class="product__info">
+              <div>
+                <h3 class="product__name">Chocolate Dream Cake</h3>
+                <p class="product__price">90.000đ</p>
+              </div>
+              <button type="button" class="product__cart" aria-label="Thêm Chocolate Dream Cake vào giỏ">
+                <img src="assets/icons/cart-small.svg" alt="" width="10" height="9">
+              </button>
+            </div>
+          </li>
+          <li class="product">
+            <img src="assets/images/product-croissant-hanh-nhan.png" alt="" class="product__image" width="234" height="119">
+            <div class="product__info">
+              <div>
+                <h3 class="product__name">Croissant Hạnh nhân</h3>
+                <p class="product__price">55.000đ</p>
+              </div>
+              <button type="button" class="product__cart" aria-label="Thêm Croissant Hạnh nhân vào giỏ">
+                <img src="assets/icons/cart-small.svg" alt="" width="10" height="9">
+              </button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===== Ưu đãi ===== -->
+      <section class="promo">
+        <img src="assets/images/promo.png" alt="" class="promo__bg">
+        <div class="promo__content">
+          <h2 class="promo__title">Ưu đãi đặc biệt</h2>
+          <div class="promo__row">
+            <p>Giảm ngay 15% cho những đơn 500.000đ</p>
+            <a href="products.html" class="promo__button">
+              Mua ngay <img src="assets/icons/arrow-right.svg" alt="" width="13" height="7">
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 
   <!-- ===== Footer ===== -->
