@@ -2362,3 +2362,178 @@ body {
   font-weight: 700;
   text-decoration: underline;
 }
+
+/* ===== Trang đăng nhập / đăng ký ===== */
+.auth {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  min-height: 765px;
+  padding: 46px 16px 60px;
+  overflow: hidden;
+}
+
+/* Hình vẽ croissant lớn làm nền phía sau khung */
+.auth__bg {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  width: 1095px;
+  max-width: none;
+  transform: translateX(-50%);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.auth__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 513px;
+  max-width: 100%;
+  padding: 15px 42px 11px;
+  border: 1px solid var(--color-brown);
+  border-radius: 24px;
+  background-color: var(--color-cream);
+  box-shadow: 0 6px 24px rgba(104, 65, 42, 0.12);
+}
+
+.auth__logo {
+  width: 123px;
+  height: auto;
+}
+
+.auth__welcome {
+  font-family: var(--font-heading);
+  font-size: 20px;
+}
+
+.auth__title {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.auth__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.auth__input {
+  width: 100%;
+  height: 58px;
+  padding: 0 22px;
+  border: 1px solid var(--color-brown);
+  border-radius: 12px;
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  font-size: 17px;
+}
+
+.auth__input::placeholder {
+  color: #8b6a56;
+}
+
+.auth__input:focus {
+  outline: 2px solid var(--color-brown);
+  outline-offset: 1px;
+}
+
+.auth__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -4px;
+  font-size: 15px;
+}
+
+.auth__remember {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.auth__remember input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--color-brown);
+}
+
+.auth__link {
+  font-weight: 700;
+}
+
+.auth__link:hover,
+.auth__switch a:hover {
+  text-decoration: underline;
+}
+
+.auth__submit {
+  height: 58px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 12px;
+  background-color: var(--color-brown);
+  color: var(--color-card);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.auth__submit:hover {
+  background-color: #4f3020;
+}
+
+/* Dòng "or" có gạch ngang hai bên */
+.auth__or {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  margin: 18px 0;
+  font-size: 16px;
+}
+
+.auth__or::before,
+.auth__or::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background-color: rgba(104, 65, 42, 0.5);
+}
+
+.auth__google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  height: 58px;
+  border: 1px solid var(--color-brown);
+  border-radius: 12px;
+  background-color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.auth__google:hover {
+  background-color: #fbf3ec;
+}
+
+.auth__switch {
+  margin-top: 18px;
+  font-size: 16px;
+}
+
+.auth__switch a {
+  font-weight: 700;
+}
