@@ -3719,3 +3719,119 @@ main [id] {
   font-size: 20px;
   text-align: center;
 }
+
+.support {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px 70px;
+}
+
+.support .page-heading {
+  padding-top: 40px;
+}
+
+.support__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.support__tab {
+  padding: 9px 24px;
+  border-radius: 999px;
+  background-color: var(--color-sand);
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.support__tab:hover {
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+}
+
+.support__section {
+  margin-top: 50px;
+}
+
+.support__title {
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(104, 65, 42, 0.35);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.faq__item {
+  border: 1px solid var(--color-brown);
+  border-radius: 14px;
+  background-color: var(--color-card);
+}
+
+.faq__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 22px;
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq__question::-webkit-details-marker {
+  display: none;
+}
+
+.faq__question::after {
+  content: "+";
+  font-size: 26px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.faq__item[open] .faq__question::after {
+  transform: rotate(45deg);
+}
+
+.faq__answer {
+  padding: 0 22px 18px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.faq__answer a,
+.policy a,
+.support__contact a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.policy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  padding-left: 22px;
+  list-style: disc;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.support__contact {
+  margin-top: 22px;
+  font-family: var(--font-heading);
+  font-size: 18px;
+}
