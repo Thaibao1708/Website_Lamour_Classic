@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ | Lamour Classic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="assets/images/logo.png" alt="L'amour Classic" width="105" height="58">
+      </a>
+
+      <nav class="nav" aria-label="Menu chính">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link nav__link--dropdown">About Us</a></li>
+          <li><a href="products.html" class="nav__link nav__link--dropdown">Products</a></li>
+          <li><a href="order.html" class="nav__link">Order</a></li>
+          <li><a href="blog.html" class="nav__link nav__link--dropdown">Blog</a></li>
+          <li><a href="contact.html" class="nav__link is-active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#" class="header__icon" aria-label="Tìm kiếm">
+          <img src="assets/icons/search.svg" alt="" width="17" height="17">
+        </a>
+        <span class="header__divider" aria-hidden="true"></span>
+        <a href="login.html" class="header__icon" aria-label="Tài khoản">
+          <img src="assets/icons/user.svg" alt="" width="14" height="15">
+        </a>
+        <a href="cart.html" class="header__icon header__cart" aria-label="Giỏ hàng">
+          <img src="assets/icons/cart.svg" alt="" width="18" height="16">
+          <span class="header__badge">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="contact">
+    <section class="banner banner--contact">
+      <div class="banner__content">
+        <h1 class="banner__title">Contact Us</h1>
+        <p class="banner__text">Sẵn sàng hỗ trợ, giải đáp thắc mắc, quy trình đổi trả</p>
+      </div>
+    </section>
+
+    <div class="contact__body">
+      <!-- Cột trái: thông tin liên hệ -->
+      <section class="contact__info" aria-labelledby="touch-title">
+        <h2 id="touch-title" class="contact__heading">Get in touch</h2>
+        <p class="contact__lead">Chúng tôi sẵn sàng lắng nghe bạn</p>
+
+        <ul class="contact__list">
+          <li><img src="assets/icons/phone-brown.svg" alt="" width="41" height="41"><a href="tel:+842182998">(+84) 218 2998</a></li>
+          <li><img src="assets/icons/location-brown.svg" alt="" width="41" height="41"><span>125 Phú Tân, TP. Hồ Chí Minh</span></li>
+          <li><img src="assets/icons/mail-brown.svg" alt="" width="41" height="41"><a href="mailto:Lamour@gmail.com">Lamour@gmail.com</a></li>
+        </ul>
+
+        <ul class="contact__social" aria-label="Mạng xã hội">
+          <li><a href="#" aria-label="Facebook"><img src="assets/icons/facebook-brown.svg" alt="" width="44" height="44"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="assets/icons/instagram-brown.svg" alt="" width="48" height="48"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="assets/icons/youtube-brown.svg" alt="" width="44" height="32"></a></li>
+          <li><a href="#" aria-label="TikTok"><img src="assets/icons/tiktok-brown.svg" alt="" width="46" height="46"></a></li>
+        </ul>
+
+        <img src="assets/images/croissant-sketch.png" alt="" width="501" height="353" class="contact__sketch">
+      </section>
+
+      <!-- Cột phải: bản đồ + biểu mẫu -->
+      <div class="contact__main">
+        <iframe class="contact__map" title="Bản đồ đường đến tiệm L'amour Classic" src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m2!2m1!1zUGjDuiBUw6JuLCBI4buTIENow60gTWluaA" loading="lazy" referrerpolicy="no-referrer"></iframe>
+
+        <form class="feedback" action="contact.html#contact-success" method="get" aria-labelledby="feedback-title">
+          <h2 id="feedback-title" class="contact__heading">Gửi phản hồi</h2>
+          <div class="feedback__row">
+            <label for="fb-name" class="visually-hidden">Họ và tên</label>
+            <input type="text" id="fb-name" class="feedback__input" placeholder="Họ và tên" autocomplete="name" required>
+            <label for="fb-email" class="visually-hidden">Email</label>
+            <input type="email" id="fb-email" class="feedback__input" placeholder="Email" autocomplete="email" required>
+          </div>
+          <label for="fb-message" class="visually-hidden">Tin nhắn phản hồi</label>
+          <textarea id="fb-message" class="feedback__input feedback__message" placeholder="Tin nhắn phản hồi" rows="6" required></textarea>
+          <button type="submit" class="feedback__submit">Gửi phản hồi <img src="assets/icons/arrow-right.svg" alt="" width="40" height="22"></button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Hộp "Đã gửi phản hồi": hiện khi địa chỉ trang kết thúc bằng #contact-success -->
+    <div id="contact-success" class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-success-title">
+      <div class="modal__box">
+        <img src="assets/icons/check-circle.svg" alt="" width="186" height="186" class="modal__icon">
+        <h2 id="contact-success-title" class="modal__title">Gửi phản hồi thành công</h2>
+        <p class="modal__text">Cảm ơn bạn! Chúng tôi sẽ liên hệ lại sớm nhất.</p>
+        <a href="index.html" class="modal__button">Về trang chủ</a>
+        <a href="contact.html" class="modal__link">Đóng</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__main">
+      <a href="index.html" class="footer__logo">
+        <img src="assets/images/logo-footer.png" alt="L'amour Classic" width="142" height="121">
+      </a>
+
+      <span class="footer__divider" aria-hidden="true"></span>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Quick contact</h2>
+        <ul class="footer__list">
+          <li><a href="about.html">About us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Support</h2>
+        <ul class="footer__list">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--contact">
+        <h2 class="footer__title">Contact VN</h2>
+        <ul class="footer__list footer__list--icon">
+          <li>
+            <img src="assets/icons/phone.svg" alt="" width="18" height="18" class="footer__phone-icon">
+            <a href="tel:+84xxxxxxxxxxxx">+84xxxxxxxxxxxx</a>
+          </li>
+          <li>
+            <img src="assets/icons/mail.svg" alt="" width="17" height="17">
+            <a href="mailto:Lamour@gmail.com">Lamour@gmail.com</a>
+          </li>
+          <li>
+            <img src="assets/icons/location.svg" alt="" width="16" height="16">
+            <span>Phường phú tân, HCMC</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--social">
+        <h2 class="footer__title">Follow Us</h2>
+        <ul class="footer__social">
+          <li><a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="" width="20" height="20"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="" width="23" height="23"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="" width="21" height="15"></a></li>
+          <li><a href="#" aria-label="TikTok"><img src="assets/icons/tiktok.svg" alt="" width="21" height="21"></a></li>
+        </ul>
+      </div>
+
+      <span class="footer__divider" aria-hidden="true"></span>
+
+      <div class="footer__col footer__col--newsletter">
+        <h2 class="footer__title">Join Our Membership</h2>
+        <p class="footer__text">Get the notice and discount</p>
+        <form class="newsletter" action="#" method="post">
+          <label for="newsletter-email" class="visually-hidden">Email của bạn</label>
+          <input type="email" id="newsletter-email" name="email" class="newsletter__input" placeholder="Your email address" required>
+          <button type="submit" class="newsletter__button" aria-label="Đăng ký">
+            <img src="assets/icons/arrow.svg" alt="" width="20" height="20">
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 L’amour Classic</p>
+      <p class="footer__love">Release with love <img src="assets/icons/heart.svg" alt="" width="12" height="12"></p>
+    </div>
+  </footer>
+
+</body>
+</html>
