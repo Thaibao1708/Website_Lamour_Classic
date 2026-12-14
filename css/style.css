@@ -3714,3 +3714,73 @@ main [id] {
 .auth__card--forgot .auth__switch {
   margin-top: 24px;
 }
+
+/* ===== Trang tìm kiếm ===== */
+.search__form {
+  display: flex;
+  align-items: center;
+  width: 560px;
+  max-width: 100%;
+  height: 52px;
+  margin: 26px auto 0;
+  border: 1px solid var(--color-brown);
+  border-radius: 26px;
+  background-color: var(--color-card);
+  overflow: hidden;
+}
+
+.search__form:focus-within {
+  box-shadow: 0 0 0 3px rgba(104, 65, 42, 0.18);
+}
+
+.search__input {
+  flex: 1;
+  height: 100%;
+  padding: 0 22px;
+  border: none;
+  background: none;
+  color: var(--color-brown);
+  font-size: 17px;
+  outline: none;
+}
+
+.search__input::placeholder {
+  color: #8b6a56;
+}
+
+.search__submit {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 100%;
+  border: none;
+  background-color: var(--color-sand);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search__submit:hover {
+  background-color: #f3d0a8;
+}
+
+.search__status {
+  margin: 22px 0 18px;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  text-align: center;
+}
+
+.shop-card[hidden],
+.search__empty[hidden] {
+  display: none;
+}
+
+.search__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 16px 10px;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  text-align: center;
+}
