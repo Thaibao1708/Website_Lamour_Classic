@@ -2537,3 +2537,20 @@ body {
 .auth__switch a {
   font-weight: 700;
 }
+
+/* Trang đăng ký: tiêu đề cao hơn, không có dòng "Welcome Back" */
+.auth__card--register {
+  min-height: 657px;
+}
+
+.auth__card--register .auth__title {
+  margin-top: 30px;
+}
+
+.auth__card--register .auth__submit {
+  margin-top: 14px;
+}
+
+.auth__card--register .auth__switch {
+  margin-top: 24px;
+}
