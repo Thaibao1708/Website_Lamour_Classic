@@ -2324,3 +2324,41 @@ body {
     justify-content: flex-start;
   }
 }
+
+/* ===== Trang yêu thích ===== */
+.favorites__grid {
+  margin: 34px 0 0 12px;
+}
+
+/* Nút trái tim góc trên phải của thẻ bánh */
+.favorite-remove {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--color-card);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.favorite-remove:hover {
+  transform: scale(1.1);
+}
+
+.favorites__more {
+  margin: 30px 0 0 12px;
+  font-size: 17px;
+}
+
+.favorites__more a {
+  font-weight: 700;
+  text-decoration: underline;
+}
