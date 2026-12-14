@@ -1,4 +1,3 @@
-/* ===== Biến dùng chung (lấy từ Figma) ===== */
 :root {
   --color-brown: #68412a;
   --color-cream: #f7ede3;
@@ -9,7 +8,6 @@
 
   --font-heading: "Inria Serif", Georgia, serif;
   --font-body: "Inter", Arial, Helvetica, sans-serif;
-  /* Figma dùng Freestyle Script (font của Windows, không có trên web): máy nào có sẵn thì dùng, không thì thay bằng Dancing Script */
   --font-script: "Freestyle Script", "Dancing Script", cursive;
   --font-script-alt: "Island Moments", cursive;
 
@@ -18,7 +16,6 @@
   --footer-width: 1250px;
 }
 
-/* ===== Chung ===== */
 body {
   font-family: var(--font-body);
   font-size: 16px;
@@ -34,7 +31,6 @@ body {
   padding: 0 16px;
 }
 
-/* Ẩn khỏi màn hình nhưng trình đọc màn hình vẫn đọc được */
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -44,7 +40,6 @@ body {
   white-space: nowrap;
 }
 
-/* ===== Header ===== */
 .header {
   position: sticky;
   top: 0;
@@ -89,7 +84,6 @@ body {
   transition: border-color 0.2s;
 }
 
-/* Mũi tên tam giác cạnh mục có menu con */
 .nav__link--dropdown::after {
   content: "";
   border-top: 8px solid currentColor;
@@ -136,7 +130,6 @@ body {
   text-align: center;
 }
 
-/* ===== Nút ===== */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -161,7 +154,6 @@ body {
   height: 23px;
 }
 
-/* ===== Trang chủ: banner ===== */
 .hero {
   height: 233px;
   background: url("../assets/images/hero.png") center / cover no-repeat;
@@ -193,7 +185,6 @@ body {
   line-height: 1.15;
 }
 
-/* Dòng chữ nhỏ có gạch ngang hai bên */
 .hero__tagline {
   display: flex;
   align-items: center;
@@ -241,7 +232,6 @@ body {
   background-color: var(--color-brown-light);
 }
 
-/* ===== Trang chủ: phần thân ===== */
 .home {
   max-width: var(--content-width);
   padding-bottom: 14px;
@@ -364,7 +354,6 @@ body {
   margin: 5px 0 0 auto;
 }
 
-/* Hai gạch ngang phía trên hàng sản phẩm */
 .home__divider {
   display: flex;
   justify-content: center;
@@ -450,7 +439,6 @@ body {
   color: var(--color-cream);
 }
 
-/* Vị trí ảnh nền lấy đúng theo khung cắt trong Figma */
 .promo__bg {
   position: absolute;
   left: -1.28%;
@@ -500,7 +488,6 @@ body {
   background-color: #fff;
 }
 
-/* ===== Tiêu đề trang (dùng cho các trang con) ===== */
 .page-heading {
   padding-top: 38px;
   text-align: center;
@@ -519,7 +506,6 @@ body {
   line-height: 1.2;
 }
 
-/* ===== Trang sản phẩm ===== */
 .shop {
   max-width: var(--content-width);
   padding-bottom: 36px;
@@ -569,7 +555,6 @@ body {
   gap: 23px 24px;
 }
 
-/* Chọn tab nào thì ẩn các bánh không thuộc loại đó */
 .shop:has(#cat-banh-mi:checked) .shop-card:not(.banh-mi),
 .shop:has(#cat-banh-kem:checked) .shop-card:not(.banh-kem),
 .shop:has(#cat-banh-ngot:checked) .shop-card:not(.banh-ngot),
@@ -676,7 +661,6 @@ body {
   border-radius: 8px;
 }
 
-/* ===== Trang chi tiết sản phẩm ===== */
 .detail {
   max-width: 1364px;
   margin: 0 auto;
@@ -820,7 +804,6 @@ body {
   appearance: textfield;
 }
 
-/* Ẩn mũi tên tăng giảm mặc định của ô số */
 .quantity__input::-webkit-inner-spin-button,
 .quantity__input::-webkit-outer-spin-button {
   -webkit-appearance: none;
@@ -888,7 +871,6 @@ body {
   font-weight: 700;
 }
 
-/* ===== Banner đầu trang con (đặt hàng, liên hệ…) ===== */
 .banner {
   display: flex;
   align-items: center;
@@ -918,7 +900,6 @@ body {
   line-height: 1.2;
 }
 
-/* ===== Trang đặt hàng ===== */
 .order__body {
   display: flex;
   align-items: flex-start;
@@ -995,7 +976,6 @@ body {
   top: 10px;
 }
 
-/* Nút nằm vắt ngang mép dưới khung, như trong Figma */
 .delivery-form__submit {
   position: absolute;
   left: 229px;
@@ -1023,7 +1003,6 @@ body {
   margin-top: 28px;
 }
 
-/* ===== Trang thanh toán ===== */
 .checkout {
   padding: 0 16px 50px;
 }
@@ -1116,7 +1095,6 @@ body {
   cursor: pointer;
 }
 
-/* Nút tròn chọn phương thức thanh toán */
 .payment__option input {
   appearance: none;
   flex-shrink: 0;
@@ -1211,7 +1189,6 @@ body {
   background-color: #4f3020;
 }
 
-/* ===== Footer ===== */
 .footer {
   background-color: var(--color-brown);
   color: var(--color-sand);
@@ -1329,7 +1306,6 @@ body {
   cursor: pointer;
 }
 
-/* Icon gốc là mũi tên trái, xoay lại cho đúng thiết kế */
 .newsletter__button img {
   transform: rotate(-179.88deg);
 }
@@ -1338,7 +1314,6 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  /* Đường kẻ chạy hết chiều ngang, chữ vẫn thẳng với nội dung phía trên */
   padding: 10px max(16px, calc((100% - var(--footer-width)) / 2 + 16px)) 14px;
   border-top: 2.7px solid var(--color-sand);
   font-size: 10px;
@@ -1356,7 +1331,6 @@ body {
   gap: 4px;
 }
 
-/* ===== Màn hình nhỏ ===== */
 @media (max-width: 900px) {
   .header__inner {
     flex-wrap: wrap;
@@ -1475,8 +1449,6 @@ body {
   }
 }
 
-/* ===== Hộp thông báo (đặt hàng thành công) ===== */
-/* Ẩn mặc định, hiện khi địa chỉ trang có #success (CSS :target) */
 .modal {
   position: fixed;
   inset: 63px 0 0;
@@ -1560,7 +1532,6 @@ body {
   opacity: 0.75;
 }
 
-/* ===== Trang theo dõi đơn hàng ===== */
 .tracking {
   max-width: 1354px;
   margin: 0 auto;
@@ -1632,7 +1603,6 @@ body {
   background-color: #4f3020;
 }
 
-/* Thanh tiến trình 4 bước */
 .tracker {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1648,7 +1618,6 @@ body {
   text-align: center;
 }
 
-/* Đường nối sang bước kế tiếp */
 .tracker__step:not(:last-child)::after {
   content: "";
   position: absolute;
@@ -1672,7 +1641,6 @@ body {
   background-color: var(--color-cream);
 }
 
-/* Vạch nhỏ dưới mỗi vòng tròn */
 .tracker__dot::after {
   content: "";
   position: absolute;
@@ -1693,7 +1661,6 @@ body {
   background-color: var(--color-brown);
 }
 
-/* Bước đã xong: chấm đặc ở giữa */
 .tracker__step.is-done .tracker__dot::before {
   content: "";
   position: absolute;
@@ -1737,12 +1704,10 @@ body {
   }
 }
 
-/* Icon tài khoản trên header: gạch chân khi đang ở trang tài khoản */
 .header__icon.is-active {
   box-shadow: inset 0 -1.5px 0 var(--color-brown);
 }
 
-/* ===== Trang tài khoản: khung chung ===== */
 .account {
   display: grid;
   grid-template-columns: 299px 1fr;
@@ -1800,7 +1765,6 @@ body {
   background-color: #fbf3ec;
 }
 
-/* ===== Trang hồ sơ ===== */
 .profile {
   max-width: 1141px;
   padding: 30px 41px 36px 46px;
@@ -1854,7 +1818,6 @@ body {
   background-color: #f3e2d4;
 }
 
-/* Khi dùng bàn phím, vẫn thấy được nút đang chọn */
 .avatar input:focus-visible + .avatar__button,
 .avatar:focus-within .avatar__button {
   outline: 2px solid var(--color-brown);
@@ -1950,7 +1913,6 @@ body {
   }
 }
 
-/* ===== Trang lịch sử mua hàng ===== */
 .history__tabs {
   display: flex;
   flex-wrap: wrap;
@@ -1995,7 +1957,6 @@ body {
   margin: 38px 0 0 12px;
 }
 
-/* Lọc đơn theo tab */
 .history:has(#st-pending:checked) .order-card:not(.pending),
 .history:has(#st-shipping:checked) .order-card:not(.shipping),
 .history:has(#st-delivered:checked) .order-card:not(.delivered),
@@ -2144,7 +2105,6 @@ body {
   }
 }
 
-/* ===== Trang địa chỉ ===== */
 .address-add {
   margin: 30px 0 0 12px;
 }
@@ -2164,7 +2124,6 @@ body {
   transition: background-color 0.2s;
 }
 
-/* Ẩn tam giác mặc định của thẻ summary */
 .address-add__toggle::-webkit-details-marker {
   display: none;
 }
@@ -2326,12 +2285,10 @@ body {
   }
 }
 
-/* ===== Trang yêu thích ===== */
 .favorites__grid {
   margin: 34px 0 0 12px;
 }
 
-/* Nút trái tim góc trên phải của thẻ bánh */
 .favorite-remove {
   position: absolute;
   top: 10px;
@@ -2364,7 +2321,6 @@ body {
   text-decoration: underline;
 }
 
-/* ===== Trang đăng nhập / đăng ký ===== */
 .auth {
   position: relative;
   display: flex;
@@ -2374,7 +2330,6 @@ body {
   overflow: hidden;
 }
 
-/* Hình vẽ croissant lớn làm nền phía sau khung */
 .auth__bg {
   position: absolute;
   top: -6px;
@@ -2493,7 +2448,6 @@ body {
   background-color: #4f3020;
 }
 
-/* Dòng "or" có gạch ngang hai bên */
 .auth__or {
   display: flex;
   align-items: center;
@@ -2539,7 +2493,6 @@ body {
   font-weight: 700;
 }
 
-/* Trang đăng ký: tiêu đề cao hơn, không có dòng "Welcome Back" */
 .auth__card--register {
   min-height: 657px;
 }
@@ -2556,7 +2509,6 @@ body {
   margin-top: 24px;
 }
 
-/* ===== Trang Về chúng tôi (About Us) ===== */
 .container-wide {
   width: 100%;
   margin: 0 auto;
@@ -2576,7 +2528,6 @@ body {
   text-align: center;
 }
 
-/* 1. Giới thiệu */
 .intro {
   display: flex;
   gap: 26px;
@@ -2624,7 +2575,6 @@ body {
   object-fit: cover;
 }
 
-/* 2. Tầm nhìn & Sứ mệnh */
 .vision {
   max-width: 1394px;
   padding-top: 90px;
@@ -2666,7 +2616,6 @@ body {
   line-height: 1.45;
 }
 
-/* 3. Giá trị cốt lõi */
 .values {
   max-width: 1408px;
   padding-top: 90px;
@@ -2708,7 +2657,6 @@ body {
   line-height: 1.5;
 }
 
-/* 4. Quá trình phát triển */
 .timeline {
   max-width: 1351px;
   padding-top: 90px;
@@ -2871,7 +2819,6 @@ body {
   }
 }
 
-/* ===== Trang Blog: Tin tức + Khuyến mãi ===== */
 .blog {
   padding-bottom: 42px;
 }
@@ -2896,7 +2843,6 @@ body {
   margin-top: 16px;
 }
 
-/* Bài nổi bật: ảnh bên trái, thẻ chữ đè lên mép ảnh */
 .news-feature {
   display: flex;
   flex: 0 0 835px;
@@ -2988,7 +2934,6 @@ body {
   line-height: 1.3;
 }
 
-/* Khuyến mãi */
 .deals {
   margin-top: 70px;
 }
@@ -3114,7 +3059,6 @@ body {
   }
 }
 
-/* ===== Trang Liên hệ ===== */
 .contact {
   padding: 32px 0 70px;
 }
@@ -3132,7 +3076,6 @@ body {
   padding: 42px 24px 0;
 }
 
-/* Vạch dọc ngăn hai cột */
 .contact__body::before {
   content: "";
   grid-row: 1;
@@ -3325,7 +3268,6 @@ body {
   }
 }
 
-/* ===== Menu thả xuống (About Us, Products, Blog) ===== */
 .nav__item {
   position: relative;
 }
@@ -3347,7 +3289,6 @@ body {
   transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
 }
 
-/* Cầu nối vô hình để chuột đi từ chữ xuống menu không bị tắt */
 .nav__menu::before {
   content: "";
   position: absolute;
@@ -3378,12 +3319,10 @@ body {
   background-color: var(--color-sand);
 }
 
-/* Nhảy tới từng phần không bị thanh đầu trang che mất */
 main [id] {
   scroll-margin-top: 80px;
 }
 
-/* ===== About: Lợi ích cộng đồng ===== */
 .community {
   max-width: 1390px;
   padding-top: 90px;
@@ -3436,7 +3375,6 @@ main [id] {
   }
 }
 
-/* ===== Hộp xác nhận (đăng xuất) ===== */
 .modal__box--confirm {
   width: 391px;
   padding: 40px 34px 36px;
@@ -3485,7 +3423,6 @@ main [id] {
   background-color: #4f3020;
 }
 
-/* ===== Trang giỏ hàng ===== */
 .cart {
   padding: 0 16px 60px;
 }
@@ -3684,7 +3621,6 @@ main [id] {
   opacity: 0.8;
 }
 
-/* ===== Trang quên mật khẩu ===== */
 .auth__card--forgot {
   align-self: flex-start;
   min-height: 0;
@@ -3715,7 +3651,6 @@ main [id] {
   margin-top: 24px;
 }
 
-/* ===== Trang tìm kiếm ===== */
 .search__form {
   display: flex;
   align-items: center;
