@@ -676,6 +676,218 @@ body {
   border-radius: 8px;
 }
 
+/* ===== Trang chi tiết sản phẩm ===== */
+.detail {
+  max-width: 1364px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+  font-family: var(--font-heading);
+}
+
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 0 12px;
+  font-size: 15px;
+}
+
+.breadcrumb li + li::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 10px;
+  margin-right: 14px;
+  background: url("../assets/icons/chevron-right.svg") center / contain no-repeat;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb [aria-current] {
+  font-weight: 700;
+}
+
+.detail__layout {
+  display: grid;
+  grid-template-columns: 539px 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.gallery__main {
+  width: 100%;
+  height: 449px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.gallery__thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-top: 21px;
+}
+
+.gallery__thumbs img {
+  width: 100%;
+  height: 162px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.detail__title {
+  margin-top: 4px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.rating__stars {
+  display: flex;
+  gap: 3px;
+}
+
+.rating__text {
+  font-size: 20px;
+}
+
+.detail__price {
+  margin-top: 6px;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.detail__desc {
+  max-width: 672px;
+  margin-top: 8px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.quantity {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 206px;
+  height: 56px;
+  margin-top: 18px;
+  border: 1px solid var(--color-brown);
+  border-radius: 14px;
+  background-color: var(--color-card);
+}
+
+.quantity__btn {
+  width: 56px;
+  height: 100%;
+  border: none;
+  background: none;
+  color: var(--color-brown);
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.quantity__btn:hover {
+  background-color: #eed5c1;
+}
+
+.quantity__btn:first-child {
+  border-radius: 14px 0 0 14px;
+}
+
+.quantity__btn:last-child {
+  border-radius: 0 14px 14px 0;
+}
+
+.quantity__input {
+  width: 60px;
+  border: none;
+  background: none;
+  color: var(--color-brown);
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* Ẩn mũi tên tăng giảm mặc định của ô số */
+.quantity__input::-webkit-inner-spin-button,
+.quantity__input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.buy__actions {
+  display: flex;
+  gap: 15px;
+  margin: 18px 0 0 -15px;
+}
+
+.buy__now {
+  width: 354px;
+  height: 66px;
+  border: none;
+  border-radius: 33px;
+  background-color: var(--color-brown);
+  color: var(--color-card);
+  font-family: var(--font-heading);
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.buy__now:hover {
+  background-color: #4f3020;
+}
+
+.buy__cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 91px;
+  height: 66px;
+  border: 1px solid var(--color-brown);
+  border-radius: 33px;
+  background-color: #eed5c1;
+  transition: background-color 0.2s;
+}
+
+.buy__cart:hover {
+  background-color: #e5c5ac;
+}
+
+.extra {
+  margin-top: 26px;
+}
+
+.extra__title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.extra__list {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  row-gap: 8px;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.extra__list dt {
+  font-weight: 700;
+}
+
 /* ===== Footer ===== */
 .footer {
   background-color: var(--color-brown);
@@ -875,6 +1087,24 @@ body {
   .products,
   .shop-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail__layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .breadcrumb ol {
+    padding-left: 0;
+  }
+
+  .buy__actions {
+    margin-left: 0;
+  }
+
+  .buy__now {
+    width: auto;
+    flex: 1;
   }
 
   .promo {
