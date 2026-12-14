@@ -904,6 +904,7 @@ body {
 }
 
 .banner__title {
+  font-family: var(--font-heading);
   font-size: 56px;
   font-weight: 700;
   line-height: 1.1;
@@ -2867,5 +2868,248 @@ body {
 
   .timeline__tab + .timeline__tab::before {
     width: 25px;
+  }
+}
+
+/* ===== Trang Blog: Tin tức + Khuyến mãi ===== */
+.blog {
+  padding-bottom: 42px;
+}
+
+.news {
+  max-width: 1387px;
+  margin: 0 auto;
+  padding: 66px 24px 0;
+}
+
+.news__title {
+  font-family: var(--font-heading);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.news__layout {
+  display: flex;
+  gap: 45px;
+  margin-top: 16px;
+}
+
+/* Bài nổi bật: ảnh bên trái, thẻ chữ đè lên mép ảnh */
+.news-feature {
+  display: flex;
+  flex: 0 0 835px;
+  height: 458px;
+}
+
+.news-feature__image {
+  flex: 0 0 550px;
+  width: 550px;
+  height: 458px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.news-feature__card {
+  position: relative;
+  flex: 0 0 330px;
+  margin-left: -45px;
+  padding: 55px 29px 24px;
+  border-radius: 20px;
+  background-color: var(--color-card);
+  box-shadow: 0 4px 14px rgba(104, 65, 42, 0.15);
+}
+
+.news-feature__date {
+  display: inline-block;
+  padding: 6px 19px;
+  border-radius: 8px;
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+  font-size: 14px;
+}
+
+.news-feature__title {
+  margin-top: 11px;
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.news-feature__text {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.news__side {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.news-card {
+  position: relative;
+  height: 222px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.news-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.news-card:hover .news-card__image {
+  transform: scale(1.05);
+}
+
+.news-card__title {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  padding: 8px 30px;
+  background-color: rgba(104, 65, 42, 0.85);
+  color: var(--color-cream);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Khuyến mãi */
+.deals {
+  margin-top: 70px;
+}
+
+.banner--deals {
+  min-height: 262px;
+}
+
+.deal {
+  position: relative;
+  max-width: 1358px;
+  min-height: 413px;
+  margin: 37px auto 0;
+  padding: 43px 73px 40px;
+  overflow: hidden;
+  border-radius: 25px;
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+}
+
+.deal__sketch {
+  position: absolute;
+  top: 50%;
+  right: -40px;
+  width: 760px;
+  transform: translateY(-50%);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.deal > :not(.deal__sketch) {
+  position: relative;
+}
+
+.deal__badge {
+  display: inline-block;
+  padding: 9px 26px;
+  border-radius: 999px;
+  background-color: var(--color-sand);
+  color: var(--color-brown);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.deal__title {
+  margin-top: 30px;
+  font-family: var(--font-heading);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.deal__text {
+  margin-top: 4px;
+  padding-left: 10px;
+  font-size: 18px;
+}
+
+.deal__button {
+  display: grid;
+  place-items: center;
+  width: 275px;
+  height: 58px;
+  margin-top: 26px;
+  border-radius: 12px;
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  transition: background-color 0.2s ease;
+}
+
+.deal__button:hover {
+  background-color: var(--color-sand);
+}
+
+.deal__time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 49px;
+  padding-left: 20px;
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .news__layout,
+  .news-feature {
+    flex-direction: column;
+  }
+
+  .news-feature {
+    flex: none;
+    height: auto;
+  }
+
+  .news-feature__image {
+    flex: none;
+    width: 100%;
+    height: 300px;
+  }
+
+  .news-feature__card {
+    flex: none;
+    margin: -40px 16px 0;
+    padding-top: 24px;
+  }
+
+  .news__title,
+  .deal__title {
+    font-size: 44px;
+  }
+
+  .deal {
+    margin: 30px 16px 0;
+    padding: 32px 24px;
+  }
+
+  .deal__button {
+    width: 100%;
   }
 }

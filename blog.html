@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Lamour Classic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="assets/images/logo.png" alt="L'amour Classic" width="105" height="58">
+      </a>
+
+      <nav class="nav" aria-label="Menu chính">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link nav__link--dropdown">About Us</a></li>
+          <li><a href="products.html" class="nav__link nav__link--dropdown">Products</a></li>
+          <li><a href="order.html" class="nav__link">Order</a></li>
+          <li><a href="blog.html" class="nav__link nav__link--dropdown is-active" aria-current="page">Blog</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#" class="header__icon" aria-label="Tìm kiếm">
+          <img src="assets/icons/search.svg" alt="" width="17" height="17">
+        </a>
+        <span class="header__divider" aria-hidden="true"></span>
+        <a href="login.html" class="header__icon" aria-label="Tài khoản">
+          <img src="assets/icons/user.svg" alt="" width="14" height="15">
+        </a>
+        <a href="cart.html" class="header__icon header__cart" aria-label="Giỏ hàng">
+          <img src="assets/icons/cart.svg" alt="" width="18" height="16">
+          <span class="header__badge">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="blog">
+    <!-- Tin tức -->
+    <section id="tin-tuc" class="news" aria-labelledby="news-title">
+      <h1 id="news-title" class="news__title">Tin tức</h1>
+
+      <div class="news__layout">
+        <article class="news-feature">
+          <img src="assets/images/shop-croissant-bo-phap.png" alt="Croissant bơ Pháp mới ra lò" width="550" height="458" class="news-feature__image">
+          <div class="news-feature__card">
+            <time datetime="2026-10-29" class="news-feature__date">29/10/2026</time>
+            <h2 class="news-feature__title">Mùa bánh ngọt cuối năm ấm áp cùng L'amour Classic</h2>
+            <p class="news-feature__text">Khi tiết trời bắt đầu dịu mát và những ngày cuối năm gõ cửa, gian bếp L'amour Classic lại rộn ràng hơn với những mẻ bánh nướng vàng ươm, thơm dịu mùi bơ Pháp và vani. Dù là một buổi sáng vội vàng cần chiếc croissant giòn rụm kèm tách trà nóng, hay một buổi chiều cuối tuần muốn tìm chút ngọt ngào thanh nhẹ bên người thân, tiệm luôn sẵn sàng đón bạn bằng sự chỉn chu trong từng chiếc bánh.</p>
+          </div>
+        </article>
+
+        <div class="news__side">
+          <article class="news-card">
+            <img src="assets/images/shop-croissant-hanh-nhan.png" alt="" width="459" height="222" class="news-card__image">
+            <h2 class="news-card__title">Mùa bánh cuối năm: Gian bếp L'amour Classic rộn ràng những mẻ bánh bơ Pháp nướng mới mỗi sáng</h2>
+          </article>
+          <article class="news-card">
+            <img src="assets/images/shop-banh-mi-nguyen-cam.png" alt="" width="459" height="222" class="news-card__image">
+            <h2 class="news-card__title">Nướng mới mỗi ngày: Từng chiếc bánh được ủ bột thủ công và tiết chế độ ngọt vừa vặn</h2>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Khuyến mãi -->
+    <section id="khuyen-mai" class="deals" aria-labelledby="deals-title">
+      <div class="banner banner--deals">
+        <div class="banner__content">
+          <h2 id="deals-title" class="banner__title">Khuyến mãi</h2>
+          <p class="banner__text">Ưu đãi đặc biệt dành riêng cho bạn</p>
+        </div>
+      </div>
+
+      <div class="deal">
+        <img src="assets/images/croissant-sketch.png" alt="" class="deal__sketch">
+        <p class="deal__badge">Ưu đãi đặc biệt</p>
+        <p class="deal__title">Giảm ngay 20%</p>
+        <p class="deal__text">Cho tất cả loại bánh ngọt</p>
+        <a href="products.html" class="deal__button">Mua ngay</a>
+        <p class="deal__time"><img src="assets/icons/clock.svg" alt="" width="22" height="22">Thời gian từ <time datetime="2026-10-26">26/10/2026</time> - <time datetime="2026-11-29">29/11/2026</time></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__main">
+      <a href="index.html" class="footer__logo">
+        <img src="assets/images/logo-footer.png" alt="L'amour Classic" width="142" height="121">
+      </a>
+
+      <span class="footer__divider" aria-hidden="true"></span>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Quick contact</h2>
+        <ul class="footer__list">
+          <li><a href="about.html">About us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Support</h2>
+        <ul class="footer__list">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--contact">
+        <h2 class="footer__title">Contact VN</h2>
+        <ul class="footer__list footer__list--icon">
+          <li>
+            <img src="assets/icons/phone.svg" alt="" width="18" height="18" class="footer__phone-icon">
+            <a href="tel:+84xxxxxxxxxxxx">+84xxxxxxxxxxxx</a>
+          </li>
+          <li>
+            <img src="assets/icons/mail.svg" alt="" width="17" height="17">
+            <a href="mailto:Lamour@gmail.com">Lamour@gmail.com</a>
+          </li>
+          <li>
+            <img src="assets/icons/location.svg" alt="" width="16" height="16">
+            <span>Phường phú tân, HCMC</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--social">
+        <h2 class="footer__title">Follow Us</h2>
+        <ul class="footer__social">
+          <li><a href="#" aria-label="Facebook"><img src="assets/icons/facebook.svg" alt="" width="20" height="20"></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="" width="23" height="23"></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="assets/icons/youtube.svg" alt="" width="21" height="15"></a></li>
+          <li><a href="#" aria-label="TikTok"><img src="assets/icons/tiktok.svg" alt="" width="21" height="21"></a></li>
+        </ul>
+      </div>
+
+      <span class="footer__divider" aria-hidden="true"></span>
+
+      <div class="footer__col footer__col--newsletter">
+        <h2 class="footer__title">Join Our Membership</h2>
+        <p class="footer__text">Get the notice and discount</p>
+        <form class="newsletter" action="#" method="post">
+          <label for="newsletter-email" class="visually-hidden">Email của bạn</label>
+          <input type="email" id="newsletter-email" name="email" class="newsletter__input" placeholder="Your email address" required>
+          <button type="submit" class="newsletter__button" aria-label="Đăng ký">
+            <img src="assets/icons/arrow.svg" alt="" width="20" height="20">
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 L’amour Classic</p>
+      <p class="footer__love">Release with love <img src="assets/icons/heart.svg" alt="" width="12" height="12"></p>
+    </div>
+  </footer>
+
+</body>
+</html>
