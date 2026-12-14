@@ -3683,3 +3683,34 @@ main [id] {
   height: auto;
   opacity: 0.8;
 }
+
+/* ===== Trang quên mật khẩu ===== */
+.auth__card--forgot {
+  align-self: flex-start;
+  min-height: 0;
+  padding-bottom: 44px;
+}
+
+.auth__card--forgot .auth__title {
+  margin-top: 30px;
+}
+
+.auth__hint {
+  max-width: 400px;
+  margin-top: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.auth__card--forgot .auth__form {
+  margin-top: 26px;
+}
+
+.auth__card--forgot .auth__submit {
+  margin-top: 14px;
+}
+
+.auth__card--forgot .auth__switch {
+  margin-top: 24px;
+}
