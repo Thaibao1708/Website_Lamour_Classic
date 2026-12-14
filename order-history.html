@@ -100,7 +100,7 @@
           </li>
         </ul>
       </nav>
-      <a href="login.html" class="account__logout">
+      <a href="#logout-confirm" class="account__logout">
         <img src="assets/icons/logout.svg" alt="" width="22" height="22">
         Đăng xuất
       </a>
@@ -155,6 +155,17 @@
       <!-- Chỉ hiện khi tab đang chọn không có đơn nào -->
       <p class="history__empty">Chưa có đơn hàng nào ở mục này.</p>
     </section>
+    <!-- Hộp "Đăng xuất tài khoản?": hiện khi bấm Đăng xuất (#logout-confirm) -->
+    <div id="logout-confirm" class="modal" role="dialog" aria-modal="true" aria-labelledby="logout-title" aria-describedby="logout-text">
+      <div class="modal__box modal__box--confirm">
+        <h2 id="logout-title" class="modal__title">Đăng xuất tài khoản?</h2>
+        <p id="logout-text" class="modal__text">Bạn có chắc là muốn đăng xuất không? Thao tác này sẽ kết thúc phiên đăng nhập của bạn.</p>
+        <div class="modal__actions">
+          <a href="#dong" class="modal__choice">Hủy</a>
+          <a href="login.html" class="modal__choice modal__choice--primary">Đăng xuất</a>
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- ===== Footer ===== -->

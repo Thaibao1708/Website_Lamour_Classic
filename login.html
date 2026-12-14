@@ -115,6 +115,17 @@
         <a href="index.html" class="modal__link">Về trang chủ</a>
       </div>
     </div>
+    <!-- Hộp "Đăng nhập thất bại": hiện khi địa chỉ trang kết thúc bằng #login-failed
+         (sau này máy chủ kiểm tra sai email/mật khẩu sẽ chuyển về địa chỉ này) -->
+    <div id="login-failed" class="modal" role="alertdialog" aria-modal="true" aria-labelledby="login-failed-title" aria-describedby="login-failed-text">
+      <div class="modal__box">
+        <img src="assets/icons/error-circle.svg" alt="" width="186" height="186" class="modal__icon">
+        <h2 id="login-failed-title" class="modal__title">Đăng nhập thất bại</h2>
+        <p id="login-failed-text" class="modal__text">Email hoặc mật khẩu chưa đúng. Vui lòng kiểm tra lại.</p>
+        <a href="#login-email" class="modal__button">Nhập lại thông tin</a>
+        <a href="register.html" class="modal__link">Chưa có tài khoản? Đăng ký</a>
+      </div>
+    </div>
   </main>
 
   <!-- ===== Footer ===== -->
