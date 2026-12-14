@@ -1473,3 +1473,88 @@ body {
     margin-left: 0;
   }
 }
+
+/* ===== Hộp thông báo (đặt hàng thành công) ===== */
+/* Ẩn mặc định, hiện khi địa chỉ trang có #success (CSS :target) */
+.modal {
+  position: fixed;
+  inset: 63px 0 0;
+  z-index: 5;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: rgba(60, 38, 25, 0.45);
+}
+
+.modal:target {
+  display: flex;
+}
+
+.modal__box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 446px;
+  max-width: 100%;
+  padding: 40px 24px 38px;
+  border-radius: 24px;
+  background-color: var(--color-cream);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: modal-in 0.25s ease-out;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+.modal__icon {
+  width: 186px;
+  height: 186px;
+}
+
+.modal__title {
+  margin-top: 4px;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.modal__text {
+  margin-top: 6px;
+  font-size: 17px;
+}
+
+.modal__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 258px;
+  height: 52px;
+  margin-top: 24px;
+  border-radius: 26px;
+  background-color: var(--color-brown);
+  color: var(--color-card);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.modal__button:hover {
+  background-color: #4f3020;
+}
+
+.modal__link {
+  margin-top: 16px;
+  font-size: 18px;
+  text-decoration: underline;
+}
+
+.modal__link:hover {
+  opacity: 0.75;
+}

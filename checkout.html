@@ -51,7 +51,7 @@
       <h1 class="page-heading__title">Thanh toán</h1>
     </div>
 
-    <form class="checkout__layout" action="order-success.html" method="get">
+    <form class="checkout__layout" action="checkout.html#success" method="get">
       <!-- Cột trái: thông tin giao hàng -->
       <section class="checkout__card">
         <h2 class="checkout__card-title">Thông tin giao hàng</h2>
@@ -125,6 +125,17 @@
         <button type="submit" class="summary__submit">Đặt hàng ngay</button>
       </section>
     </form>
+
+    <!-- Hộp "Đặt hàng thành công": hiện khi địa chỉ trang kết thúc bằng #success -->
+    <div id="success" class="modal" role="dialog" aria-modal="true" aria-labelledby="success-title">
+      <div class="modal__box">
+        <img src="assets/icons/check-circle.svg" alt="" width="186" height="186" class="modal__icon">
+        <h2 id="success-title" class="modal__title">Đặt hàng thành công</h2>
+        <p class="modal__text">Cảm ơn bạn đã đặt sản phẩm của chúng tôi</p>
+        <a href="index.html" class="modal__button">Xác nhận</a>
+        <a href="order-tracking.html" class="modal__link">Theo dõi đơn hàng</a>
+      </div>
+    </div>
   </main>
 
   <!-- ===== Footer ===== -->
