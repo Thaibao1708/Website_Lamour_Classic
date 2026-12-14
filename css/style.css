@@ -1,22 +1,23 @@
-/* ===== Biến dùng chung (sẽ chỉnh theo Figma) ===== */
+/* ===== Biến dùng chung (lấy từ Figma) ===== */
 :root {
-  --color-text: #222222;
-  --color-bg: #ffffff;
-  --color-primary: #222222;
-  --color-border: #e5e5e5;
+  --color-brown: #68412a;
+  --color-cream: #f7ede3;
+  --color-sand: #fae1c3;
 
-  --font-main: Arial, Helvetica, sans-serif;
+  --font-heading: "Inria Serif", Georgia, serif;
+  --font-body: "Inter", Arial, Helvetica, sans-serif;
 
-  --container-width: 1200px;
+  --container-width: 1050px;
+  --footer-width: 1250px;
 }
 
 /* ===== Chung ===== */
 body {
-  font-family: var(--font-main);
+  font-family: var(--font-body);
   font-size: 16px;
   line-height: 1.5;
-  color: var(--color-text);
-  background-color: var(--color-bg);
+  color: var(--color-brown);
+  background-color: var(--color-cream);
 }
 
 .container {
@@ -26,34 +27,109 @@ body {
   padding: 0 16px;
 }
 
+/* Ẩn khỏi màn hình nhưng trình đọc màn hình vẫn đọc được */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* ===== Header ===== */
 .header {
-  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-cream);
+  border-bottom: 1px solid rgba(104, 65, 42, 0.3);
+  box-shadow: 0 1px 1px rgba(12, 12, 13, 0.1), 0 1px 1px rgba(12, 12, 13, 0.05);
 }
 
 .header__inner {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding-top: 16px;
-  padding-bottom: 16px;
+  gap: 24px;
+  max-width: var(--container-width);
+  min-height: 62px;
+  margin: 0 auto;
+  padding: 2px 16px 0;
 }
 
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: var(--color-primary);
+.header__logo img {
+  width: 105px;
+  height: auto;
 }
 
 .nav__list {
   display: flex;
   flex-wrap: wrap;
-  gap: 24px;
+  align-items: center;
+  gap: 8px 26px;
 }
 
-/* ===== Hero ===== */
+.nav__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 3px;
+  border-bottom: 1.5px solid transparent;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  transition: border-color 0.2s;
+}
+
+/* Mũi tên tam giác cạnh mục có menu con */
+.nav__link--dropdown::after {
+  content: "";
+  border-top: 8px solid currentColor;
+  border-left: 5.5px solid transparent;
+  border-right: 5.5px solid transparent;
+}
+
+.nav__link:hover,
+.nav__link.is-active {
+  border-bottom-color: var(--color-brown);
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.header__icon {
+  position: relative;
+  display: flex;
+  padding: 4px;
+}
+
+.header__divider {
+  width: 1px;
+  height: 20px;
+  background-color: var(--color-brown);
+}
+
+.header__badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  border-radius: 7px;
+  background-color: var(--color-brown);
+  color: var(--color-sand);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 14px;
+  text-align: center;
+}
+
+/* ===== Hero (tạm) ===== */
 .hero {
   padding: 80px 0;
   text-align: center;
@@ -61,7 +137,168 @@ body {
 
 /* ===== Footer ===== */
 .footer {
-  padding: 24px 0;
-  border-top: 1px solid var(--color-border);
-  text-align: center;
+  background-color: var(--color-brown);
+  color: var(--color-sand);
+}
+
+.footer__main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 40px;
+  max-width: var(--footer-width);
+  margin: 0 auto;
+  padding: 10px 16px 18px;
+}
+
+.footer__logo img {
+  width: 142px;
+  height: auto;
+}
+
+.footer__divider {
+  align-self: center;
+  width: 2.7px;
+  height: 72px;
+  background-color: var(--color-sand);
+}
+
+.footer__col {
+  align-self: flex-start;
+  padding-top: 16px;
+}
+
+.footer__title {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.footer__list a:hover,
+.footer__social a:hover {
+  opacity: 0.75;
+}
+
+.footer__list--icon {
+  gap: 6px;
+}
+
+.footer__list--icon li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer__phone-icon {
+  transform: rotate(89.31deg);
+}
+
+.footer__social {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 6px;
+}
+
+.footer__text {
+  margin-bottom: 10px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.newsletter {
+  display: flex;
+  align-items: center;
+  width: 223px;
+  height: 33px;
+  padding: 1px;
+  border-radius: 16px;
+  background-color: var(--color-sand);
+}
+
+.newsletter__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 18px;
+  border: none;
+  background: transparent;
+  color: var(--color-brown);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.newsletter__input::placeholder {
+  color: var(--color-brown);
+}
+
+.newsletter__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 51px;
+  height: 31px;
+  border: none;
+  border-radius: 16px;
+  background-color: var(--color-brown);
+  cursor: pointer;
+}
+
+/* Icon gốc là mũi tên trái, xoay lại cho đúng thiết kế */
+.newsletter__button img {
+  transform: rotate(-179.88deg);
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Đường kẻ chạy hết chiều ngang, chữ vẫn thẳng với nội dung phía trên */
+  padding: 10px max(16px, calc((100% - var(--footer-width)) / 2 + 16px)) 14px;
+  border-top: 2.7px solid var(--color-sand);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.footer__bottom p:first-child {
+  font-size: 12px;
+  letter-spacing: -0.08em;
+}
+
+.footer__love {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ===== Màn hình nhỏ ===== */
+@media (max-width: 900px) {
+  .header__inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-bottom: 8px;
+  }
+
+  .nav__list {
+    justify-content: center;
+    gap: 8px 20px;
+  }
+
+  .footer__main {
+    gap: 24px 40px;
+    padding-top: 24px;
+  }
+
+  .footer__divider {
+    display: none;
+  }
 }
