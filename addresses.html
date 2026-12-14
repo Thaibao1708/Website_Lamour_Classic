@@ -12,7 +12,6 @@
 </head>
 <body>
 
-  <!-- ===== Header ===== -->
   <header class="header">
     <div class="header__inner">
       <a href="index.html" class="header__logo">
@@ -70,7 +69,6 @@
   </header>
 
   <main class="account">
-    <!-- Thanh bên: các mục của tài khoản -->
     <aside class="account__sidebar">
       <nav aria-label="Tài khoản">
         <ul class="account__menu">
@@ -106,12 +104,10 @@
       </a>
     </aside>
 
-    <!-- Khu chính: sổ địa chỉ (Figma chưa có màn này, dựng theo phong cách trang Hồ sơ) -->
     <section class="profile addresses">
       <h1 class="profile__title">Địa chỉ của tôi</h1>
       <p class="profile__subtitle">Quản lý địa chỉ nhận hàng để đặt bánh nhanh hơn</p>
 
-      <!-- Bấm để mở form thêm địa chỉ, dùng thẻ details nên không cần JavaScript -->
       <details class="address-add">
         <summary class="address-add__toggle">+ Thêm địa chỉ mới</summary>
         <form class="address-add__form" action="addresses.html" method="post">
@@ -159,7 +155,6 @@
         </li>
       </ul>
     </section>
-    <!-- Hộp "Đăng xuất tài khoản?": hiện khi bấm Đăng xuất (#logout-confirm) -->
     <div id="logout-confirm" class="modal" role="dialog" aria-modal="true" aria-labelledby="logout-title" aria-describedby="logout-text">
       <div class="modal__box modal__box--confirm">
         <h2 id="logout-title" class="modal__title">Đăng xuất tài khoản?</h2>
@@ -172,7 +167,6 @@
     </div>
   </main>
 
-  <!-- ===== Footer ===== -->
   <footer class="footer">
     <div class="footer__main">
       <a href="index.html" class="footer__logo">

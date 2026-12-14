@@ -12,7 +12,6 @@
 </head>
 <body>
 
-  <!-- ===== Header ===== -->
   <header class="header">
     <div class="header__inner">
       <a href="index.html" class="header__logo">
@@ -70,7 +69,6 @@
   </header>
 
   <main class="account">
-    <!-- Thanh bên: các mục của tài khoản -->
     <aside class="account__sidebar">
       <nav aria-label="Tài khoản">
         <ul class="account__menu">
@@ -106,12 +104,10 @@
       </a>
     </aside>
 
-    <!-- Khu chính: lịch sử mua hàng -->
     <section class="profile history">
       <h1 class="profile__title">Lịch sử mua hàng</h1>
       <p class="profile__subtitle">Theo dõi và kiểm tra các đơn hàng đã đặt</p>
 
-      <!-- Tab lọc dùng nút chọn (radio) + CSS, giống trang sản phẩm -->
       <fieldset class="history__tabs">
         <legend class="visually-hidden">Lọc theo trạng thái đơn</legend>
         <input type="radio" name="status" id="st-all" class="visually-hidden" checked>
@@ -152,10 +148,8 @@
         </li>
       </ul>
 
-      <!-- Chỉ hiện khi tab đang chọn không có đơn nào -->
       <p class="history__empty">Chưa có đơn hàng nào ở mục này.</p>
     </section>
-    <!-- Hộp "Đăng xuất tài khoản?": hiện khi bấm Đăng xuất (#logout-confirm) -->
     <div id="logout-confirm" class="modal" role="dialog" aria-modal="true" aria-labelledby="logout-title" aria-describedby="logout-text">
       <div class="modal__box modal__box--confirm">
         <h2 id="logout-title" class="modal__title">Đăng xuất tài khoản?</h2>
@@ -168,7 +162,6 @@
     </div>
   </main>
 
-  <!-- ===== Footer ===== -->
   <footer class="footer">
     <div class="footer__main">
       <a href="index.html" class="footer__logo">
