@@ -1558,3 +1558,180 @@ body {
 .modal__link:hover {
   opacity: 0.75;
 }
+
+/* ===== Trang theo dõi đơn hàng ===== */
+.tracking {
+  max-width: 1354px;
+  margin: 0 auto;
+  padding: 0 16px 60px;
+}
+
+.tracking__panel {
+  margin-top: 60px;
+  padding: 30px 24px 46px;
+  border: 1px solid var(--color-brown);
+  border-radius: 24px;
+  background-color: #f3dcca;
+}
+
+.tracking__form {
+  text-align: center;
+}
+
+.tracking__label {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 24px;
+}
+
+.tracking__row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.tracking__input {
+  width: 532px;
+  max-width: 100%;
+  height: 46px;
+  padding: 0 18px;
+  border: 1px solid var(--color-brown);
+  border-radius: 23px;
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  font-size: 17px;
+  text-align: center;
+}
+
+.tracking__input::placeholder {
+  color: #8b6a56;
+}
+
+.tracking__input:focus {
+  outline: 2px solid var(--color-brown);
+  outline-offset: 1px;
+}
+
+.tracking__submit {
+  width: 159px;
+  height: 46px;
+  border: none;
+  border-radius: 23px;
+  background-color: var(--color-brown);
+  color: var(--color-card);
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tracking__submit:hover {
+  background-color: #4f3020;
+}
+
+/* Thanh tiến trình 4 bước */
+.tracker {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1220px;
+  margin: 72px auto 0;
+}
+
+.tracker__step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Đường nối sang bước kế tiếp */
+.tracker__step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 25px;
+  left: calc(50% + 35px);
+  width: calc(100% - 70px);
+  height: 2px;
+  background-color: #c9a991;
+}
+
+.tracker__step.is-done:not(.is-current)::after {
+  background-color: var(--color-brown);
+}
+
+.tracker__dot {
+  position: relative;
+  width: 51px;
+  height: 51px;
+  border: 2px solid #c9a991;
+  border-radius: 50%;
+  background-color: var(--color-cream);
+}
+
+/* Vạch nhỏ dưới mỗi vòng tròn */
+.tracker__dot::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 2px;
+  height: 31px;
+  margin-left: -1px;
+  background-color: #c9a991;
+}
+
+.tracker__step.is-done .tracker__dot,
+.tracker__step.is-done .tracker__dot::after {
+  border-color: var(--color-brown);
+}
+
+.tracker__step.is-done .tracker__dot::after {
+  background-color: var(--color-brown);
+}
+
+/* Bước đã xong: chấm đặc ở giữa */
+.tracker__step.is-done .tracker__dot::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border-radius: 50%;
+  background-color: var(--color-brown);
+}
+
+.tracker__step.is-current .tracker__dot {
+  box-shadow: 0 0 0 6px rgba(104, 65, 42, 0.15);
+}
+
+.tracker__label {
+  margin-top: 42px;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.tracker__step:not(.is-done) .tracker__label {
+  color: #8b6a56;
+}
+
+@media (max-width: 900px) {
+  .tracking__row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tracker {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 32px;
+  }
+
+  .tracker__step::after {
+    display: none;
+  }
+
+  .tracker__label {
+    font-size: 16px;
+  }
+}
