@@ -4056,3 +4056,34 @@ main [id] {
     transition: none;
   }
 }
+
+@media (max-width: 600px) {
+  .shop-card {
+    height: 236px;
+  }
+
+  .shop-card__info {
+    gap: 8px;
+    height: auto;
+    min-height: 70px;
+    padding: 6px 10px 6px 12px;
+  }
+
+  .shop-card__name {
+    line-height: 1.25;
+  }
+
+  .order-card__items p {
+    white-space: normal;
+  }
+
+  .delivery {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 350px) {
+  .hero__title {
+    margin-left: 16px;
+  }
+}
