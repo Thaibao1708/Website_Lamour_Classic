@@ -23,6 +23,7 @@ css/
   style.css           Kiểu dáng của toàn bộ website
 js/
   cart.js             Giỏ hàng, lưu trong trình duyệt
+  menu.js             Đóng mở menu trên điện thoại
 assets/
   images/             Logo, banner, ảnh nền
   images/products/    Ảnh các loại bánh
