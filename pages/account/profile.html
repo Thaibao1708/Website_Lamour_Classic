@@ -6,7 +6,7 @@
   <title>Hồ sơ của tôi | Lamour Classic</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inter:wght@400;500;700&family=Island+Moments&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="../../css/reset.css">
   <link rel="stylesheet" href="../../css/style.css">
 </head>
@@ -154,6 +154,8 @@
 
         <button type="submit" class="profile__save">Lưu thay đổi</button>
       </form>
+
+      <a href="change-password.html" class="step-back profile__password">Đổi mật khẩu</a>
     </section>
     <div id="logout-confirm" class="modal" role="dialog" aria-modal="true" aria-labelledby="logout-title" aria-describedby="logout-text">
       <div class="modal__box modal__box--confirm">
@@ -163,6 +165,14 @@
           <a href="#dong" class="modal__choice">Hủy</a>
           <a href="login.html" class="modal__choice modal__choice--primary">Đăng xuất</a>
         </div>
+      </div>
+    </div>
+    <div id="profile-saved" class="modal" role="dialog" aria-modal="true" aria-labelledby="profile-saved-title">
+      <div class="modal__box">
+        <img src="../../assets/icons/check-circle.svg" alt="" width="186" height="186" class="modal__icon">
+        <h2 id="profile-saved-title" class="modal__title">Đã lưu thay đổi</h2>
+        <p class="modal__text">Thông tin cá nhân của bạn đã được cập nhật.</p>
+        <a href="#dong" class="modal__button">Xác nhận</a>
       </div>
     </div>
   </main>
@@ -245,5 +255,7 @@
 
   <script src="../../js/cart.js"></script>
   <script src="../../js/menu.js"></script>
+  <script src="../../js/newsletter.js"></script>
+  <script src="../../js/account.js"></script>
 </body>
 </html>

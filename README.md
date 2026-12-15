@@ -12,18 +12,24 @@ Tải dự án về, mở file `index.html` bằng trình duyệt. Không cần 
 
 ```
 index.html            Trang chủ, mở file này để xem web
+404.html              Trang báo lỗi khi gõ sai đường dẫn (GitHub Pages tự dùng)
 pages/
   products/           Danh sách bánh, chi tiết từng loại bánh, tìm kiếm
-  orders/             Giỏ hàng, thông tin giao hàng, thanh toán, theo dõi đơn
-  account/            Đăng nhập, đăng ký, quên mật khẩu, hồ sơ,
-                      lịch sử mua hàng, địa chỉ, yêu thích
-  info/               Giới thiệu, blog, liên hệ, hỗ trợ khách hàng
+  orders/             Giỏ hàng, thông tin giao hàng, phương thức thanh toán,
+                      xác nhận đơn, chi tiết đơn, theo dõi đơn
+  account/            Đăng nhập, đăng ký, quên và đổi mật khẩu,
+                      hồ sơ, lịch sử mua hàng, địa chỉ, yêu thích
+  info/               Giới thiệu, blog, bài viết, liên hệ, hỗ trợ khách hàng
 css/
   reset.css           Xóa kiểu mặc định của trình duyệt
   style.css           Kiểu dáng của toàn bộ website
 js/
   cart.js             Giỏ hàng, lưu trong trình duyệt
+  orders.js           Đặt hàng, lịch sử, chi tiết và theo dõi đơn
+  account.js          Hồ sơ, địa chỉ, yêu thích, đổi mật khẩu
+  products.js         Lọc và phân trang danh sách bánh
   menu.js             Đóng mở menu trên điện thoại
+  newsletter.js       Ô đăng ký nhận tin cuối trang
 assets/
   images/             Logo, banner, ảnh nền
   images/products/    Ảnh các loại bánh
@@ -32,7 +38,7 @@ assets/
 
 ## Phần chưa hoạt động thật
 
-Website chưa có máy chủ, nên đăng nhập, đăng ký, gửi phản hồi, gửi email và đặt hàng mới chỉ là giao diện mẫu.
+Website chưa có máy chủ, nên đăng nhập, đăng ký, đổi mật khẩu, gửi phản hồi, gửi email, nhận tin và thanh toán mới chỉ là giao diện mẫu. Giỏ hàng, đơn hàng, địa chỉ, hồ sơ và bánh yêu thích chỉ lưu trong trình duyệt đang dùng, tiệm không nhận được đơn.
 
 ## Quy trình làm việc
 

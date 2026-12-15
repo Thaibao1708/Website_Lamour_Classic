@@ -6,7 +6,7 @@
   <title>Sản phẩm yêu thích | Lamour Classic</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inter:wght@400;500;700&family=Island+Moments&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="../../css/reset.css">
   <link rel="stylesheet" href="../../css/style.css">
 </head>
@@ -112,68 +112,13 @@
       <h1 class="profile__title">Sản phẩm yêu thích</h1>
       <p class="profile__subtitle">Những chiếc bánh bạn đã lưu lại để đặt sau</p>
 
-      <ul class="shop-grid favorites__grid">
-        <li class="shop-card">
-        <button type="button" class="favorite-remove" aria-label="Bỏ Croissant Bơ Pháp khỏi danh sách yêu thích">
-          <img src="../../assets/icons/heart-filled.svg" alt="" width="20" height="20">
-        </button>
-        <img src="../../assets/images/products/shop-croissant-bo-phap.png" alt="" class="shop-card__image" width="233" height="182">
-        <div class="shop-card__info">
-          <div>
-            <h2 class="shop-card__name">Croissant Bơ Pháp</h2>
-            <p class="shop-card__price">55.000đ</p>
-          </div>
-          <a href="../products/product.html" class="shop-card__cart" aria-label="Đặt Croissant Bơ Pháp">
-            <img src="../../assets/icons/cart-white.svg" alt="" width="16" height="14">
-          </a>
-        </div>
-      </li>
-        <li class="shop-card">
-        <button type="button" class="favorite-remove" aria-label="Bỏ Bánh Macaron Dâu khỏi danh sách yêu thích">
-          <img src="../../assets/icons/heart-filled.svg" alt="" width="20" height="20">
-        </button>
-        <img src="../../assets/images/products/shop-macaron-dau.png" alt="" class="shop-card__image" width="233" height="182">
-        <div class="shop-card__info">
-          <div>
-            <h2 class="shop-card__name">Bánh Macaron Dâu</h2>
-            <p class="shop-card__price">85.000đ</p>
-          </div>
-          <a href="../products/product-banh-macaron-dau.html" class="shop-card__cart" aria-label="Đặt Bánh Macaron Dâu">
-            <img src="../../assets/icons/cart-white.svg" alt="" width="16" height="14">
-          </a>
-        </div>
-      </li>
-        <li class="shop-card">
-        <button type="button" class="favorite-remove" aria-label="Bỏ Bánh kem dâu khỏi danh sách yêu thích">
-          <img src="../../assets/icons/heart-filled.svg" alt="" width="20" height="20">
-        </button>
-        <img src="../../assets/images/products/shop-banh-kem-dau.png" alt="" class="shop-card__image" width="233" height="182">
-        <div class="shop-card__info">
-          <div>
-            <h2 class="shop-card__name">Bánh kem dâu</h2>
-            <p class="shop-card__price">85.000đ</p>
-          </div>
-          <a href="../products/product-banh-kem-dau.html" class="shop-card__cart" aria-label="Đặt Bánh kem dâu">
-            <img src="../../assets/icons/cart-white.svg" alt="" width="16" height="14">
-          </a>
-        </div>
-      </li>
-        <li class="shop-card">
-        <button type="button" class="favorite-remove" aria-label="Bỏ Strawberry Shortcake khỏi danh sách yêu thích">
-          <img src="../../assets/icons/heart-filled.svg" alt="" width="20" height="20">
-        </button>
-        <img src="../../assets/images/products/shop-strawberry-shortcake.png" alt="" class="shop-card__image" width="233" height="182">
-        <div class="shop-card__info">
-          <div>
-            <h2 class="shop-card__name">Strawberry Shortcake</h2>
-            <p class="shop-card__price">45.000đ</p>
-          </div>
-          <a href="../products/product-strawberry-shortcake.html" class="shop-card__cart" aria-label="Đặt Strawberry Shortcake">
-            <img src="../../assets/icons/cart-white.svg" alt="" width="16" height="14">
-          </a>
-        </div>
-      </li>
-      </ul>
+      <ul class="shop-grid favorites__grid"></ul>
+
+      <div class="cart__empty favorites__empty" hidden>
+        <img src="../../assets/icons/heart-outline.svg" alt="" width="72" height="72" class="cart__empty-icon">
+        <p>Bạn chưa lưu chiếc bánh nào</p>
+        <a href="../products/products.html" class="modal__button">Xem các loại bánh</a>
+      </div>
 
       <p class="favorites__more">Muốn thêm bánh vào danh sách? <a href="../products/products.html">Xem tất cả sản phẩm</a></p>
     </section>
@@ -267,5 +212,7 @@
 
   <script src="../../js/cart.js"></script>
   <script src="../../js/menu.js"></script>
+  <script src="../../js/newsletter.js"></script>
+  <script src="../../js/account.js"></script>
 </body>
 </html>

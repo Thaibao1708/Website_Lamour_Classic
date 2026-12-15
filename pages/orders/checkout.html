@@ -6,7 +6,7 @@
   <title>Thanh toán | Lamour Classic</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inter:wght@400;500;700&family=Island+Moments&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="../../css/reset.css">
   <link rel="stylesheet" href="../../css/style.css">
 </head>
@@ -130,7 +130,7 @@
           <dd class="summary__grand">0đ</dd>
         </dl>
 
-        <button type="submit" class="summary__submit">Đặt hàng ngay</button>
+        <button type="submit" class="summary__submit js-place-order">Đặt hàng ngay</button>
       </section>
     </form>
 
@@ -139,8 +139,19 @@
         <img src="../../assets/icons/check-circle.svg" alt="" width="186" height="186" class="modal__icon">
         <h2 id="success-title" class="modal__title">Đặt hàng thành công</h2>
         <p class="modal__text">Cảm ơn bạn đã đặt sản phẩm của chúng tôi</p>
+        <p class="modal__text">Mã đơn hàng: <strong class="success__code"></strong></p>
         <a href="../../index.html" class="modal__button">Xác nhận</a>
-        <a href="order-tracking.html" class="modal__link">Theo dõi đơn hàng</a>
+        <a href="order-tracking.html" class="modal__link success__track">Theo dõi đơn hàng</a>
+      </div>
+    </div>
+
+    <div id="failed" class="modal" role="dialog" aria-modal="true" aria-labelledby="failed-title">
+      <div class="modal__box">
+        <img src="../../assets/icons/error-circle.svg" alt="" width="186" height="186" class="modal__icon">
+        <h2 id="failed-title" class="modal__title">Đặt hàng không thành công</h2>
+        <p class="modal__text">Đơn hàng chưa được ghi nhận. Giỏ hàng của bạn vẫn còn nguyên, hãy kiểm tra kết nối mạng rồi thử lại.</p>
+        <a href="#dong" class="modal__button failed__retry">Thử lại</a>
+        <a href="cart.html" class="modal__link">Quay lại giỏ hàng</a>
       </div>
     </div>
   </main>
@@ -223,5 +234,7 @@
 
   <script src="../../js/cart.js"></script>
   <script src="../../js/menu.js"></script>
+  <script src="../../js/newsletter.js"></script>
+  <script src="../../js/orders.js"></script>
 </body>
 </html>

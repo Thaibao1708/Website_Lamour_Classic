@@ -6,7 +6,7 @@
   <title>Địa chỉ của tôi | Lamour Classic</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inria+Serif:wght@400;700&family=Inter:wght@400;500;700&family=Island+Moments&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inter:wght@400;500;700&family=Island+Moments&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="../../css/reset.css">
   <link rel="stylesheet" href="../../css/style.css">
 </head>
@@ -135,29 +135,9 @@
         </form>
       </details>
 
-      <ul class="address-list">
-        <li class="address-card is-default">
-          <div class="address-card__info">
-            <p class="address-card__name">Lê Thiên <span>|</span> 092******223</p>
-            <p class="address-card__text">12 Nguyễn Trãi, Phường 2, Quận 5, TP. Hồ Chí Minh</p>
-            <span class="address-card__badge">Mặc định</span>
-          </div>
-          <div class="address-card__actions">
-            <a href="#">Sửa</a>
-          </div>
-        </li>
-        <li class="address-card">
-          <div class="address-card__info">
-            <p class="address-card__name">Lê Thiên <span>|</span> 092******223</p>
-            <p class="address-card__text">45 Tôn Đức Thắng, Phường Mỹ Bình, TP. Long Xuyên, An Giang</p>
-          </div>
-          <div class="address-card__actions">
-            <a href="#">Sửa</a>
-            <a href="#">Xóa</a>
-            <button type="button" class="address-card__set">Đặt làm mặc định</button>
-          </div>
-        </li>
-      </ul>
+      <p class="address-empty" hidden>Bạn chưa lưu địa chỉ nào. Hãy thêm địa chỉ để đặt bánh nhanh hơn.</p>
+
+      <ul class="address-list"></ul>
     </section>
     <div id="logout-confirm" class="modal" role="dialog" aria-modal="true" aria-labelledby="logout-title" aria-describedby="logout-text">
       <div class="modal__box modal__box--confirm">
@@ -166,6 +146,16 @@
         <div class="modal__actions">
           <a href="#dong" class="modal__choice">Hủy</a>
           <a href="login.html" class="modal__choice modal__choice--primary">Đăng xuất</a>
+        </div>
+      </div>
+    </div>
+    <div id="delete-address" class="modal" role="dialog" aria-modal="true" aria-labelledby="delete-address-title">
+      <div class="modal__box modal__box--confirm">
+        <h2 id="delete-address-title" class="modal__title">Xóa địa chỉ này?</h2>
+        <p class="modal__text">Địa chỉ sẽ bị xóa khỏi danh sách nhận hàng của bạn.</p>
+        <div class="modal__actions">
+          <a href="#dong" class="modal__choice">Hủy</a>
+          <a href="#dong" class="modal__choice modal__choice--primary delete-address__yes">Xóa</a>
         </div>
       </div>
     </div>
@@ -249,5 +239,7 @@
 
   <script src="../../js/cart.js"></script>
   <script src="../../js/menu.js"></script>
+  <script src="../../js/newsletter.js"></script>
+  <script src="../../js/account.js"></script>
 </body>
 </html>

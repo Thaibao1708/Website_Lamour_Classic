@@ -169,7 +169,7 @@
   }
 
   function setupCheckoutPage() {
-    var list = document.querySelector(".summary__items");
+    var list = document.querySelector(".checkout__layout .summary__items");
     if (!list) return;
     var items = read();
     var t = totals(items);
@@ -195,12 +195,18 @@
 
     var submit = document.querySelector(".summary__submit");
     submit.disabled = empty;
-
-    var form = list.closest("form");
-    form.addEventListener("submit", function () {
-      save([]);
-    });
   }
+
+  window.Lamour = {
+    ROOT: ROOT,
+    read: read,
+    save: save,
+    addItem: addItem,
+    clampQty: clampQty,
+    totals: totals,
+    vnd: vnd,
+    escapeHtml: escapeHtml
+  };
 
   updateBadge();
   setupProductPage();
