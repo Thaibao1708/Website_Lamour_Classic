@@ -1,5 +1,6 @@
 (function () {
-  var KEY = "lamour-cart";
+  var KEY = "lamour-cart-v2";
+  var ROOT = document.currentScript.getAttribute("src").replace("js/cart.js", "");
   var SHIPPING = 20000;
 
   function read() {
@@ -98,9 +99,9 @@
         var name = escapeHtml(item.name);
         return (
           '<li class="cart-item" data-id="' + escapeHtml(item.id) + '">' +
-            '<img src="' + escapeHtml(item.image) + '" alt="" width="120" height="105" class="cart-item__image">' +
+            '<img src="' + escapeHtml(ROOT + item.image) + '" alt="" width="120" height="105" class="cart-item__image">' +
             '<div class="cart-item__info">' +
-              '<a href="' + escapeHtml(item.url) + '" class="cart-item__name">' + name + "</a>" +
+              '<a href="' + escapeHtml(ROOT + item.url) + '" class="cart-item__name">' + name + "</a>" +
               '<p class="cart-item__price">' + vnd(item.price) + "</p>" +
             "</div>" +
             '<div class="quantity quantity--small">' +
@@ -110,7 +111,7 @@
             "</div>" +
             '<p class="cart-item__total">' + vnd(item.qty * item.price) + "</p>" +
             '<button type="button" class="cart-item__remove" aria-label="Xóa ' + name + ' khỏi giỏ">' +
-              '<img src="assets/icons/trash.svg" alt="" width="22" height="22">' +
+              '<img src="' + ROOT + 'assets/icons/trash.svg" alt="" width="22" height="22">' +
             "</button>" +
           "</li>"
         );
@@ -177,7 +178,7 @@
     list.innerHTML = items.map(function (item) {
       return (
         '<li class="summary__item">' +
-          '<img src="' + escapeHtml(item.image) + '" alt="" width="98" height="86">' +
+          '<img src="' + escapeHtml(ROOT + item.image) + '" alt="" width="98" height="86">' +
           "<div>" +
             '<p class="summary__name">' + escapeHtml(item.name) + "</p>" +
             "<p>" + vnd(item.price) + " × " + item.qty + "</p>" +
