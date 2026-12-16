@@ -249,6 +249,18 @@
     });
   }
 
+  function setupRegister() {
+    var first = $("#reg-password");
+    var second = $("#reg-password2");
+    if (!first || !second) return;
+    function check() {
+      second.setCustomValidity(second.value && second.value !== first.value ? "Mật khẩu nhập lại chưa khớp" : "");
+    }
+    first.addEventListener("input", check);
+    second.addEventListener("input", check);
+  }
+
+  setupRegister();
   setupAddresses();
   setupFavorites();
   setupFavoriteButton();

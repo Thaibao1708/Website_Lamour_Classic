@@ -7,6 +7,11 @@
     bank: "Chuyển khoản ngân hàng",
     online: "Thanh toán trực tuyến"
   };
+  var BANK = {
+    name: "",
+    number: "",
+    owner: ""
+  };
   var STATUS = {
     pending: "Chờ xác nhận",
     shipping: "Đang giao",
@@ -103,6 +108,10 @@
     } catch (e) {}
     $(".success__code").textContent = "#" + order.code;
     $(".success__track").href = "order-tracking.html?code=" + order.code;
+    if (order.delivery.payment === "bank") {
+      $(".success__main").textContent = "Chuyển khoản ngay";
+      $(".success__main").href = "bank-transfer.html?code=" + order.code;
+    }
     location.hash = "success";
   }
 
@@ -352,6 +361,8 @@
       $(".order-detail__note").textContent = order.delivery.note || "Không có";
       $(".order-detail__payment").textContent = PAYMENTS[order.delivery.payment] || PAYMENTS.cod;
       $(".order-detail__track").href = "order-tracking.html?code=" + order.code;
+      $(".order-detail__transfer").href = "bank-transfer.html?code=" + order.code;
+      $(".order-detail__transfer").hidden = order.delivery.payment !== "bank" || order.status !== "pending";
       $(".order-detail__cancel").hidden = order.sample || order.status !== "pending";
     }
 
@@ -370,6 +381,63 @@
     render();
   }
 
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () { return copyBySelection(text); });
+    }
+    return copyBySelection(text);
+  }
+
+  function copyBySelection(text) {
+    var field = document.createElement("textarea");
+    field.value = text;
+    field.className = "visually-hidden";
+    document.body.append(field);
+    field.select();
+    var ok = document.execCommand("copy");
+    field.remove();
+    return ok ? Promise.resolve() : Promise.reject();
+  }
+
+  function setupTransfer() {
+    var page = $(".transfer");
+    if (!page) return;
+    var order = findOrder(new URLSearchParams(location.search).get("code") || "");
+    var valid = order && order.delivery.payment === "bank" && order.status === "pending";
+    if (order && !valid) {
+      $(".transfer__reason").textContent = order.delivery.payment !== "bank"
+        ? "Đơn hàng #" + order.code + " không chọn hình thức chuyển khoản."
+        : "Đơn hàng #" + order.code + " đang ở trạng thái: " + STATUS[order.status] + ".";
+    }
+    $(".transfer__missing").hidden = Boolean(valid);
+    $(".transfer__content").hidden = !valid;
+    if (!valid) return;
+
+    var total = L.totals(order.items).grand;
+    var known = Boolean(BANK.name && BANK.number && BANK.owner);
+    var raw = { transfer__number: BANK.number, transfer__amount: String(total), transfer__message: order.code };
+    $(".transfer__code").textContent = "#" + order.code;
+    $(".transfer__notice").hidden = known;
+    $(".transfer__bank").textContent = known ? BANK.name : "Đang cập nhật";
+    $(".transfer__number").textContent = known ? BANK.number : "Đang cập nhật";
+    $(".transfer__owner").textContent = known ? BANK.owner : "Đang cập nhật";
+    $(".transfer__amount").textContent = L.vnd(total);
+    $(".transfer__message").textContent = order.code;
+    $(".transfer__track").href = "order-tracking.html?code=" + order.code;
+    $(".transfer__detail").href = "order-detail.html?code=" + order.code;
+    $('[data-copy="transfer__number"]').hidden = !known;
+
+    page.addEventListener("click", function (event) {
+      var button = event.target.closest("[data-copy]");
+      if (!button) return;
+      copyText(raw[button.dataset.copy]).then(function () {
+        $(".transfer__status").textContent = "Đã sao chép: " + raw[button.dataset.copy];
+      }, function () {
+        $(".transfer__status").textContent = "Chưa sao chép được, bạn hãy chọn và chép bằng tay.";
+      });
+    });
+  }
+
   setupCoupon();
   setupDelivery();
   setupPayment();
@@ -379,4 +447,5 @@
   setupTracking();
   setupHistory();
   setupDetail();
+  setupTransfer();
 })();

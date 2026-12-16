@@ -1,6 +1,6 @@
 (function () {
   var KEY = "lamour-cart-v2";
-  var ROOT = document.currentScript.getAttribute("src").replace("js/cart.js", "");
+  var ROOT = document.currentScript.getAttribute("src").replace(/js\/cart\.js.*$/, "");
   var SHIPPING = 20000;
 
   function read() {

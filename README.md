@@ -16,10 +16,11 @@ index.html            Trang chủ, mở file này để xem web
 pages/
   products/           Danh sách bánh, chi tiết từng loại bánh, tìm kiếm
   orders/             Giỏ hàng, thông tin giao hàng, phương thức thanh toán,
-                      xác nhận đơn, chi tiết đơn, theo dõi đơn
+                      xác nhận đơn, chuyển khoản, chi tiết và theo dõi đơn
   account/            Đăng nhập, đăng ký, quên và đổi mật khẩu,
                       hồ sơ, lịch sử mua hàng, địa chỉ, yêu thích
-  info/               Giới thiệu, blog, bài viết, liên hệ, hỗ trợ khách hàng
+  info/               Giới thiệu, blog, bài viết, liên hệ, hỗ trợ khách hàng,
+                      chính sách bảo mật, điều khoản mua hàng
 css/
   reset.css           Xóa kiểu mặc định của trình duyệt
   style.css           Kiểu dáng của toàn bộ website
@@ -39,6 +40,10 @@ assets/
 ## Phần chưa hoạt động thật
 
 Website chưa có máy chủ, nên đăng nhập, đăng ký, đổi mật khẩu, gửi phản hồi, gửi email, nhận tin và thanh toán mới chỉ là giao diện mẫu. Giỏ hàng, đơn hàng, địa chỉ, hồ sơ và bánh yêu thích chỉ lưu trong trình duyệt đang dùng, tiệm không nhận được đơn.
+
+## Điền số tài khoản ngân hàng
+
+Mở `js/orders.js`, tìm `var BANK` ở đầu file và điền `name` (tên ngân hàng), `number` (số tài khoản), `owner` (chủ tài khoản). Khi chưa điền đủ, trang chuyển khoản sẽ báo khách chờ và liên hệ tiệm.
 
 ## Quy trình làm việc
 
