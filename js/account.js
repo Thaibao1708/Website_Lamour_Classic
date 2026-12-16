@@ -14,6 +14,11 @@
     }
   }
 
+  function loadList(key, fallback, valid) {
+    var items = load(key, fallback);
+    return Array.isArray(items) ? items.filter(valid) : fallback;
+  }
+
   function store(key, value) {
     try {
       localStorage.setItem(key, JSON.stringify(value));
@@ -29,10 +34,12 @@
     var toggle = $(".address-add__toggle");
     var editing = null;
     var removing = null;
-    var items = load(KEY, [
+    var items = loadList(KEY, [
       { id: 1, fullname: "Lê Thiên", phone: "092******223", address: "12 Nguyễn Trãi, Phường 2, Quận 5, TP. Hồ Chí Minh", main: true },
       { id: 2, fullname: "Lê Thiên", phone: "092******223", address: "45 Tôn Đức Thắng, Phường Mỹ Bình, TP. Long Xuyên, An Giang", main: false }
-    ]);
+    ], function (item) {
+      return Boolean(item && item.id && item.fullname && item.phone && item.address);
+    });
 
     function byId(id) {
       return items.filter(function (item) { return item.id === id; })[0];
@@ -128,12 +135,12 @@
 
   function readFavorites() {
     var P = "assets/images/products/";
-    return load(FAVORITES_KEY, [
+    return loadList(FAVORITES_KEY, [
       { id: "croissant-bo-phap", name: "Croissant Bơ Pháp", price: 55000, image: P + "shop-croissant-bo-phap.png", url: "pages/products/product.html" },
       { id: "banh-macaron-dau", name: "Bánh Macaron Dâu", price: 85000, image: P + "shop-macaron-dau.png", url: "pages/products/product-banh-macaron-dau.html" },
       { id: "banh-kem-dau", name: "Bánh kem dâu", price: 85000, image: P + "shop-banh-kem-dau.png", url: "pages/products/product-banh-kem-dau.html" },
       { id: "strawberry-shortcake", name: "Strawberry Shortcake", price: 45000, image: P + "shop-strawberry-shortcake.png", url: "pages/products/product-strawberry-shortcake.html" }
-    ]);
+    ], L.isProduct);
   }
 
   function setupFavorites() {

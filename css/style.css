@@ -22,6 +22,14 @@ body {
   line-height: 1.5;
   color: var(--color-brown);
   background-color: var(--color-cream);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+  width: 100%;
 }
 
 .container {
@@ -156,7 +164,7 @@ body {
 
 .hero {
   height: 233px;
-  background: url("../assets/images/hero.png") center / cover no-repeat;
+  background: url("../assets/images/hero.jpg") center / cover no-repeat;
 }
 
 .hero .container {
@@ -876,7 +884,7 @@ body {
   align-items: center;
   min-height: 321px;
   padding: 0 24px;
-  background: url("../assets/images/hero.png") center right / cover no-repeat;
+  background: url("../assets/images/hero.jpg") center right / cover no-repeat;
 }
 
 .banner__content {
@@ -2758,6 +2766,7 @@ body {
   }
 
   .intro__card {
+    flex: none;
     min-height: 0;
     padding: 32px 24px;
   }
@@ -4782,7 +4791,7 @@ button.order-card__again {
 
 @media (max-width: 600px) {
   .banner {
-    background-image: linear-gradient(rgba(247, 237, 227, 0.72), rgba(247, 237, 227, 0.72)), url("../assets/images/hero.png");
+    background-image: linear-gradient(rgba(247, 237, 227, 0.72), rgba(247, 237, 227, 0.72)), url("../assets/images/hero.jpg");
   }
 }
 
@@ -4888,5 +4897,81 @@ button.order-card__again {
   .transfer__row dt {
     grid-column: 1 / -1;
     font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__list,
+  .footer__text,
+  .footer__bottom,
+  .footer__bottom p:first-child {
+    font-size: 13px;
+  }
+
+  .footer__list {
+    gap: 10px;
+  }
+
+  .footer__bottom p:first-child {
+    letter-spacing: 0;
+  }
+
+  .newsletter {
+    width: 100%;
+    max-width: 320px;
+    height: 44px;
+    border-radius: 22px;
+  }
+
+  .newsletter__button {
+    height: 42px;
+    border-radius: 21px;
+  }
+
+  input:not([type="radio"]):not([type="checkbox"]):not([type="file"]):not(.quantity__input),
+  select:not(.quantity__input),
+  textarea:not(.quantity__input) {
+    font-size: 16px;
+  }
+
+  .about__content {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .about__text {
+    width: auto;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .product {
+    height: 190px;
+  }
+
+  .product__info {
+    height: auto;
+    min-height: 60px;
+    gap: 8px;
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .product__cart {
+    flex: none;
+    width: 32px;
+    height: 32px;
+  }
+
+  .account__menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .account__link {
+    gap: 10px;
+    height: 52px;
+    padding: 0 8px;
+    font-size: 15px;
   }
 }

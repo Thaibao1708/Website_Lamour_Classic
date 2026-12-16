@@ -3,10 +3,16 @@
   var ROOT = document.currentScript.getAttribute("src").replace(/js\/cart\.js.*$/, "");
   var SHIPPING = 20000;
 
+  function isProduct(item) {
+    return Boolean(item && item.id && item.name && item.price > 0 && item.image && item.url);
+  }
+
   function read() {
     try {
       var items = JSON.parse(localStorage.getItem(KEY));
-      return Array.isArray(items) ? items : [];
+      return Array.isArray(items) ? items.filter(function (item) {
+        return isProduct(item) && item.qty > 0;
+      }) : [];
     } catch (e) {
       return [];
     }
@@ -199,6 +205,7 @@
 
   window.Lamour = {
     ROOT: ROOT,
+    isProduct: isProduct,
     read: read,
     save: save,
     addItem: addItem,

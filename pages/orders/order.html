@@ -4,11 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Đặt hàng | Lamour Classic</title>
+  <meta name="description" content="Điền thông tin nhận bánh tại L’amour Classic.">
+  <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Inter:wght@400;500;700&family=Island+Moments&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
-  <link rel="stylesheet" href="../../css/reset.css?v=20261216">
-  <link rel="stylesheet" href="../../css/style.css?v=20261216">
+  <link rel="stylesheet" href="../../css/reset.css?v=20261216b">
+  <link rel="stylesheet" href="../../css/style.css?v=20261216b">
 </head>
 <body>
 
@@ -87,19 +89,19 @@
         <div class="field">
           <img src="../../assets/icons/user-filled.svg" alt="" width="20" height="20" class="field__icon">
           <label for="fullname" class="visually-hidden">Họ và tên</label>
-          <input type="text" id="fullname" name="fullname" placeholder="Họ và tên" autocomplete="name" required>
+          <input type="text" id="fullname" name="fullname" placeholder="Họ và tên" autocomplete="name" pattern=".*\S.*" title="Vui lòng không để trống" required>
         </div>
 
         <div class="field">
           <img src="../../assets/icons/phone-brown.svg" alt="" width="20" height="20" class="field__icon field__icon--phone">
           <label for="phone" class="visually-hidden">Số điện thoại</label>
-          <input type="tel" id="phone" name="phone" placeholder="Số điện thoại" autocomplete="tel" pattern="[0-9 +]{9,15}" title="Nhập 9–15 chữ số" required>
+          <input type="tel" id="phone" name="phone" placeholder="Số điện thoại" autocomplete="tel" pattern=" *(\+84|0)([ .]?[0-9]){9,10} *" title="Nhập số điện thoại bắt đầu bằng 0 hoặc +84" required>
         </div>
 
         <div class="field">
           <img src="../../assets/icons/location-brown.svg" alt="" width="20" height="20" class="field__icon">
           <label for="address" class="visually-hidden">Địa chỉ</label>
-          <input type="text" id="address" name="address" placeholder="Địa chỉ" autocomplete="street-address" required>
+          <input type="text" id="address" name="address" placeholder="Địa chỉ" autocomplete="street-address" pattern=".*\S.*" title="Vui lòng không để trống" required>
         </div>
 
         <div class="field field--note">
@@ -193,9 +195,9 @@
     </div>
   </footer>
 
-  <script src="../../js/cart.js?v=20261216"></script>
-  <script src="../../js/menu.js?v=20261216"></script>
-  <script src="../../js/newsletter.js?v=20261216"></script>
-  <script src="../../js/orders.js?v=20261216"></script>
+  <script src="../../js/cart.js?v=20261216b"></script>
+  <script src="../../js/menu.js?v=20261216b"></script>
+  <script src="../../js/newsletter.js?v=20261216b"></script>
+  <script src="../../js/orders.js?v=20261216b"></script>
 </body>
 </html>

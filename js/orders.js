@@ -46,7 +46,10 @@
 
   function readOrders() {
     var orders = load(localStorage, ORDERS_KEY, []);
-    return Array.isArray(orders) ? orders : [];
+    return Array.isArray(orders) ? orders.filter(function (order) {
+      return order && order.code && order.date && STATUS[order.status] && order.delivery &&
+        Array.isArray(order.items) && order.items.every(L.isProduct);
+    }) : [];
   }
 
   function writeOrders(orders) {
